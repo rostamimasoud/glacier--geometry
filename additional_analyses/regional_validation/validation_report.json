@@ -1,0 +1,19 @@
+{
+  "verified_utc": "2026-11-03T03:18:09.783752+00:00",
+  "original_input_files_unchanged": true,
+  "executed_fit_script_matches_prefit_hash": true,
+  "all_fold_prediction_hashes_match": true,
+  "all_117_fits_converged": true,
+  "all_117_inner_cv_counts_are_five": true,
+  "all_39_outer_glacier_sets_disjoint": true,
+  "all_117_heldout_region_effects_zero": true,
+  "folds_completed": 39,
+  "glaciers_predicted": 132195,
+  "train_event_count_range": [
+    33,
+    40
+  ],
+  "frozen_B2_B1_G_reproduces_original": true,
+  "frozen_FULL_B2_G_reproduces_original": true,
+  "figure_preview_visually_inspected": true
+}

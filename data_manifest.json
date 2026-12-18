@@ -1,0 +1,152 @@
+[
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP6/units.csv",
+    "included": false,
+    "size_bytes": 26187095,
+    "sha256": "58e630fd1be262d92e75659fabf3ce0e8f094908ddffc2ef7548a5dc823dd5fb"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP6/cov/climate_pop_dhdt.csv",
+    "included": false,
+    "size_bytes": 14504502,
+    "sha256": "a6e612c513b39066972066834e1e9f49d9dddb1597b69007d92be6e02b70a4cd"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP6/cov/chelsa_tterm.csv",
+    "included": false,
+    "size_bytes": 9236064,
+    "sha256": "9845f310bf8538bf5dca76f1d1f1843338ea6c1fbe9a7a6923ab44e64e254a27"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP6/cov/iceboost_stats.csv",
+    "included": false,
+    "size_bytes": 20207597,
+    "sha256": "3cc16d8bc748ff52caeab261e7a907378aaec5d421bca8752fdbd00a9028a59b"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP6/cov/iceboost_scale.csv",
+    "included": false,
+    "size_bytes": 9077500,
+    "sha256": "687b3003cd1d35e89589ec5257ed0d7e76bbfff05a8a7b57a84d0f78ae125c44"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP6/cov/history_outcome.csv",
+    "included": false,
+    "size_bytes": 10255437,
+    "sha256": "e7849df74d78e80f384346a307f924bf55c6affcbc3c2ce2ebfe469cc17233e5"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/cov/cov_windows_v2.csv",
+    "included": false,
+    "size_bytes": 28732406,
+    "sha256": "94ef4e2c7208f67030f5649da0a76884ba313accedb0a3885b855d454574b41c"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/catalog_v2/labels_v2.csv",
+    "included": false,
+    "size_bytes": 9135285,
+    "sha256": "791a0dbbbcb9e77c2e688deec201d34126221f9a651a336f91c8471806c043fa"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/catalog_v2/events_corrected_v2.csv",
+    "included": false,
+    "size_bytes": 132946,
+    "sha256": "eeebaced1d5b4b13a8a3f09005c5be7196a446ad108fa583ae9e50e5ba42becf"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/catalog_v2/correction_log_v2.csv",
+    "included": false,
+    "size_bytes": 13543,
+    "sha256": "b124d29ca09f030a872f4b6842fbd0fcd65b5d85d2bd93c31ebb95154893eb68"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/prospective/pred_frozen_v2.csv",
+    "included": false,
+    "size_bytes": 26121616,
+    "sha256": "450e67f5aa2db871f0fde396a285ce9e99df67d110b21f1e7d8ce03d0c8fdaa8"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/prospective/events_2026_candidates.csv",
+    "included": false,
+    "size_bytes": 2730,
+    "sha256": "a518c3e6e98c83cd4abf29e8a3e5ea99a261a5644121279dbcb7ba981b326410"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/prospective/events_2026_mapped.csv",
+    "included": false,
+    "size_bytes": 3453,
+    "sha256": "f86fabdbbff9fa0a7422ef05f9597057d2acf244566e05120d79a214228eec5c"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/prospective/events_2026_raw_mapped.csv",
+    "included": false,
+    "size_bytes": 3221,
+    "sha256": "b4808c41ab7ddbb2dc30e8cf5ab9e816a0ba90d081a5a4b1c400df6b587fb42b"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/prospective/events_2026_raw_candidates_detail.csv",
+    "included": false,
+    "size_bytes": 16276,
+    "sha256": "4152c9c5da9b303ee4b8d2be39428e80cbc34a7917289f2b42a1230dd882b516"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "WP7/prospective/events_2026_sens_mapped.csv",
+    "included": false,
+    "size_bytes": 301,
+    "sha256": "acf2bf7e3d34c321ff68ca3d1fe9da7798a9eeecb760d9e537bdf0357a02890e"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "data_open/RGI2000-v7.0-G-global-attributes.csv",
+    "included": false,
+    "size_bytes": 74734943,
+    "sha256": "58846e0bee2e736db4e2070ff54a922dafb6043eca12df71d7467406355f1c7c"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "data_open/hugonnet2021_rgi7_pergla_rates.csv",
+    "included": false,
+    "size_bytes": 185417538,
+    "sha256": "856ce623d1e0ceae49ab8544d6ce2d7b7587a2207f8f0f89694cfcbe7dfba857"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "data_open/bashkova2026/glacier_breakoff_database.xlsx",
+    "included": false,
+    "size_bytes": 809954,
+    "sha256": "0a5db9d233194edf53caf159dd2cb34cb0be4e1ac926e034f590fee92ef55c61"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "data_open/cru_ts410/cru_ts4.10.2011.2020.tmp.dat.nc.gz",
+    "included": false,
+    "size_bytes": 36508556,
+    "sha256": "079d5ccb26011da67416bdad8037e0461fb614b2785a1a2b7c8f944861e3909c"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "data_open/cru_ts410/cru_ts4.10.1991.2000.tmp.dat.nc.gz",
+    "included": false,
+    "size_bytes": 36409468,
+    "sha256": "0f2a1f83a00ea511155f95d35d2fc244d6afd2d85f373815c562c37b700159ea"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "data_open/cru_ts410/cru_ts4.10.2001.2010.tmp.dat.nc.gz",
+    "included": false,
+    "size_bytes": 36518581,
+    "sha256": "8f9a98fbfee9dcd31e6407105754a80f6ee124a52148b9f7098c608856924a4a"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "data_open/cru_ts410/cru_ts4.10.1971.1980.tmp.dat.nc.gz",
+    "included": false,
+    "size_bytes": 35358495,
+    "sha256": "8531e4531ec67c84b1061afe032d2da4566134df6fff0adc5e0db128fec8ed16"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "data_open/cru_ts410/cru_ts4.10.1981.1990.tmp.dat.nc.gz",
+    "included": false,
+    "size_bytes": 35557282,
+    "sha256": "cb4e8fa58e2226933a5f6cd1608eff037ab0defa0b06372dd893ca953ef299f0"
+  },
+  {
+    "path_under_GLACIER_DATA_ROOT": "data_open/ghs_pop/GHS_POP_E2015_GLOBE_R2023A_4326_30ss_V1_0.zip",
+    "included": false,
+    "size_bytes": 479789621,
+    "sha256": "56d8ba87940d1f4e276b558cb33f965c06b51be579051cdb8e53295806d30fe1"
+  }
+]

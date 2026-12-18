@@ -1,0 +1,3 @@
+预测冻结 2026-10-15 12:34:43 (在把任何 2026 年事件对应到冰川之前; 预测只用 2000-2015 训练标签):
+128447445f59bb47c9c1ebbbc73c7c06c4dd839e839ad19f5453c5dceeb7a9da  freeze_predictions_v2.py
+450e67f5aa2db871f0fde396a285ce9e99df67d110b21f1e7d8ce03d0c8fdaa8  prospective/pred_frozen_v2.csv

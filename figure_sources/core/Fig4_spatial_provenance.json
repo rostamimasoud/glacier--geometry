@@ -1,0 +1,777 @@
+{
+  "source": "Original Sentinel-2 L2A RGB crops and cached IceBoost v2 per-glacier masks (RGI 7.0)",
+  "mask": "Finite thickness in band 1; approximate ice-mask boundary, not the original RGI polygon",
+  "satellite_note": "Real georeferenced RGB pixels; acquisition dates and scene sources recorded per panel. Static masks are not re-delineated from these scenes.",
+  "global_map_n": 132167,
+  "local_maps": {
+    "A1_LangtangLirung": {
+      "projection": "EPSG:32645",
+      "main_or_eligible_candidate_glaciers": [
+        "RGI2000-v7.0-G-15-05732"
+      ],
+      "context_glaciers": [
+        "RGI2000-v7.0-G-15-05732",
+        "RGI2000-v7.0-G-15-05730",
+        "RGI2000-v7.0-G-15-05731",
+        "RGI2000-v7.0-G-15-05733",
+        "RGI2000-v7.0-G-15-05739"
+      ],
+      "locator_lonlat": [
+        85.52701,
+        28.28858
+      ],
+      "locator_basis": "source-area centroid (Rui Li arXiv 2609.04563v1)",
+      "map_extent_km": [
+        -6.309491197353461,
+        5.408008802646538,
+        -3.9256091562309305,
+        1.5243908437690696
+      ],
+      "display_marker_lonlat": [
+        85.528159,
+        28.288708
+      ],
+      "display_marker_source": "HiRISK RHA NP3 (28 August 2026)",
+      "satellite": {
+        "scene_id": "S2B_45RUM_20251117_0_L2A",
+        "datetime": "2025-11-17T05:00:49.018000Z",
+        "date": "2025-11-17",
+        "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/R/UM/2025/11/S2B_45RUM_20251117_0_L2A/TCI.tif",
+        "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_45RUM_20251117_0_L2A",
+        "platform": "sentinel-2b",
+        "collection": "sentinel-2-l2a",
+        "product": "Level-2A true-colour image (TCI, red/green/blue)",
+        "attribution": "Contains modified Copernicus Sentinel data (2025)",
+        "cloud_cover_scene_percent": 0.052343,
+        "crs": "EPSG:32645",
+        "pixel_size_m": [
+          10.0,
+          10.0
+        ],
+        "bounds_relative_km": [
+          -6.310741197353462,
+          5.409258802646538,
+          -3.9306091562309304,
+          1.5293908437690698
+        ],
+        "bounds_projected_m": [
+          349240.0,
+          3126120.0,
+          360960.0,
+          3131580.0
+        ],
+        "shape_rgb": [
+          546,
+          1172,
+          3
+        ],
+        "sha256": "d13d7d506f25369d66778e9eb5d17fff2d50a696a75bb23769de6b4cf7bbd4e2",
+        "processing": "Rectangular crop of source TCI; no synthetic content, compositing, retouching or local contrast enhancement; original RGB values retained",
+        "black_nodata_fraction": 0.0,
+        "file": "data/satellite/A1_LangtangLirung.tif",
+        "pixel_shape": [
+          546,
+          1172,
+          3
+        ]
+      }
+    },
+    "A3_Suldenferner": {
+      "projection": "EPSG:32632",
+      "main_or_eligible_candidate_glaciers": [
+        "RGI2000-v7.0-G-11-02917"
+      ],
+      "context_glaciers": [
+        "RGI2000-v7.0-G-11-02823",
+        "RGI2000-v7.0-G-11-02821",
+        "RGI2000-v7.0-G-11-02822",
+        "RGI2000-v7.0-G-11-02917",
+        "RGI2000-v7.0-G-11-02824",
+        "RGI2000-v7.0-G-11-02826",
+        "RGI2000-v7.0-G-11-02819",
+        "RGI2000-v7.0-G-11-02825",
+        "RGI2000-v7.0-G-11-02827",
+        "RGI2000-v7.0-G-11-02918",
+        "RGI2000-v7.0-G-11-02830",
+        "RGI2000-v7.0-G-11-02818"
+      ],
+      "locator_lonlat": [
+        10.545,
+        46.50889
+      ],
+      "locator_basis": "named glacier; search centre Ortler summit (Wikipedia)",
+      "map_extent_km": [
+        -2.1552377762014974,
+        5.693822307322454,
+        -3.3257256202436984,
+        0.32499999999999996
+      ],
+      "display_marker_lonlat": [
+        10.545,
+        46.50889
+      ],
+      "display_marker_source": "named glacier; search centre Ortler summit (Wikipedia)",
+      "satellite": {
+        "scene_id": "S2C_32TPS_20250919_0_L2A",
+        "datetime": "2025-09-19T10:18:12.178000Z",
+        "date": "2025-09-19",
+        "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/PS/2025/9/S2C_32TPS_20250919_0_L2A/TCI.tif",
+        "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_32TPS_20250919_0_L2A",
+        "platform": "sentinel-2c",
+        "collection": "sentinel-2-l2a",
+        "product": "Level-2A true-colour image (TCI, red/green/blue)",
+        "attribution": "Contains modified Copernicus Sentinel data (2025)",
+        "cloud_cover_scene_percent": 0.003318,
+        "crs": "EPSG:32632",
+        "pixel_size_m": [
+          10.0,
+          10.0
+        ],
+        "bounds_relative_km": [
+          -2.160707734439522,
+          5.699292265560478,
+          -3.3307256202436983,
+          0.32927437975630164
+        ],
+        "bounds_projected_m": [
+          616370.0,
+          5148420.0,
+          624230.0,
+          5152080.0
+        ],
+        "shape_rgb": [
+          366,
+          786,
+          3
+        ],
+        "sha256": "dbf9a59d1b2e5d0d0b408658bb0ef06b99bb2f436cf0095e5a5caaef9b5590b6",
+        "processing": "Rectangular crop of source TCI; no synthetic content, compositing, retouching or local contrast enhancement; original RGB values retained",
+        "black_nodata_fraction": 0.0,
+        "file": "data/satellite/A3_Suldenferner.tif",
+        "pixel_shape": [
+          366,
+          786,
+          3
+        ]
+      }
+    },
+    "A11_MuztaghAta2": {
+      "projection": "EPSG:32643",
+      "main_or_eligible_candidate_glaciers": [
+        "RGI2000-v7.0-G-13-18588"
+      ],
+      "context_glaciers": [
+        "RGI2000-v7.0-G-13-18588",
+        "RGI2000-v7.0-G-13-18548",
+        "RGI2000-v7.0-G-13-18589",
+        "RGI2000-v7.0-G-13-18590",
+        "RGI2000-v7.0-G-13-18523",
+        "RGI2000-v7.0-G-13-18521",
+        "RGI2000-v7.0-G-13-18591",
+        "RGI2000-v7.0-G-13-18584",
+        "RGI2000-v7.0-G-13-18582",
+        "RGI2000-v7.0-G-13-18580"
+      ],
+      "locator_lonlat": [
+        75.11583,
+        38.27833
+      ],
+      "locator_basis": "peak coordinates (Muztagh Ata summit; Wikipedia)",
+      "map_extent_km": [
+        -9.08101007996284,
+        1.0189899200371588,
+        -1.1522261322022873,
+        3.5454482864023644
+      ],
+      "display_marker_lonlat": [
+        75.11583,
+        38.27833
+      ],
+      "display_marker_source": "peak coordinates (Muztagh Ata summit; Wikipedia)",
+      "satellite": {
+        "scene_id": "S2C_43SEC_20250901_0_L2A",
+        "datetime": "2025-09-01T05:58:40.636000Z",
+        "date": "2025-09-01",
+        "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/S/EC/2025/9/S2C_43SEC_20250901_0_L2A/TCI.tif",
+        "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_43SEC_20250901_0_L2A",
+        "platform": "sentinel-2c",
+        "collection": "sentinel-2-l2a",
+        "product": "Level-2A true-colour image (TCI, red/green/blue)",
+        "attribution": "Contains modified Copernicus Sentinel data (2025)",
+        "cloud_cover_scene_percent": 0.006493,
+        "crs": "EPSG:32643",
+        "pixel_size_m": [
+          10.0,
+          10.0
+        ],
+        "bounds_relative_km": [
+          -9.08101007996284,
+          1.0189899200371584,
+          -1.1533889228999614,
+          3.5466110771000383
+        ],
+        "bounds_projected_m": [
+          501050.0,
+          4235550.0,
+          511150.0,
+          4240250.0
+        ],
+        "shape_rgb": [
+          470,
+          1010,
+          3
+        ],
+        "sha256": "b6cffe4db242f2e15b006668660899dd7a6eea94fe3272ea0c42d863f7f5cba8",
+        "processing": "Rectangular crop of source TCI; no synthetic content, compositing, retouching or local contrast enhancement; original RGB values retained",
+        "black_nodata_fraction": 2.106593638087213e-06,
+        "file": "data/satellite/A11_MuztaghAta2.tif",
+        "pixel_shape": [
+          470,
+          1010,
+          3
+        ]
+      }
+    },
+    "A9_Humantay": {
+      "projection": "EPSG:32718",
+      "main_or_eligible_candidate_glaciers": [
+        "RGI2000-v7.0-G-16-01698",
+        "RGI2000-v7.0-G-16-01699",
+        "RGI2000-v7.0-G-16-01700",
+        "RGI2000-v7.0-G-16-01691",
+        "RGI2000-v7.0-G-16-01695"
+      ],
+      "context_glaciers": [
+        "RGI2000-v7.0-G-16-01698",
+        "RGI2000-v7.0-G-16-01699",
+        "RGI2000-v7.0-G-16-01700",
+        "RGI2000-v7.0-G-16-01691",
+        "RGI2000-v7.0-G-16-01693",
+        "RGI2000-v7.0-G-16-01690",
+        "RGI2000-v7.0-G-16-01695",
+        "RGI2000-v7.0-G-16-01692",
+        "RGI2000-v7.0-G-16-01689",
+        "RGI2000-v7.0-G-16-01694",
+        "RGI2000-v7.0-G-16-01701",
+        "RGI2000-v7.0-G-16-01685",
+        "RGI2000-v7.0-G-16-01686",
+        "RGI2000-v7.0-G-16-01684",
+        "RGI2000-v7.0-G-16-01696",
+        "RGI2000-v7.0-G-16-01697",
+        "RGI2000-v7.0-G-16-01683",
+        "RGI2000-v7.0-G-16-01655"
+      ],
+      "locator_lonlat": [
+        -72.587076,
+        -13.313348
+      ],
+      "locator_basis": "peak coordinates (Humantay summit; Wikipedia)",
+      "map_extent_km": [
+        -3.811483314269315,
+        4.088691685730684,
+        -1.8723462228253482,
+        1.8021537771746514
+      ],
+      "display_marker_lonlat": [
+        -72.587076,
+        -13.313348
+      ],
+      "display_marker_source": "peak coordinates (Humantay summit; Wikipedia)",
+      "satellite": {
+        "scene_id": "S2C_18LYL_20250705_0_L2A",
+        "datetime": "2025-07-05T15:17:00.737000Z",
+        "date": "2025-07-05",
+        "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/L/YL/2025/7/S2C_18LYL_20250705_0_L2A/TCI.tif",
+        "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18LYL_20250705_0_L2A",
+        "platform": "sentinel-2c",
+        "collection": "sentinel-2-l2a",
+        "product": "Level-2A true-colour image (TCI, red/green/blue)",
+        "attribution": "Contains modified Copernicus Sentinel data (2025)",
+        "cloud_cover_scene_percent": 0.260885,
+        "crs": "EPSG:32718",
+        "pixel_size_m": [
+          10.0,
+          10.0
+        ],
+        "bounds_relative_km": [
+          -3.8181458142693154,
+          4.091854185730685,
+          -1.8738462228253483,
+          1.8061537771746516
+        ],
+        "bounds_projected_m": [
+          757580.0,
+          8525070.0,
+          765490.0,
+          8528750.0
+        ],
+        "shape_rgb": [
+          368,
+          791,
+          3
+        ],
+        "sha256": "019a0175640797cf8c5e2bce065779303d263778e8bca04b1a170d907cd547e5",
+        "processing": "Rectangular crop of source TCI; no synthetic content, compositing, retouching or local contrast enhancement; original RGB values retained",
+        "black_nodata_fraction": 0.0,
+        "file": "data/satellite/A9_Humantay.tif",
+        "pixel_shape": [
+          368,
+          791,
+          3
+        ]
+      }
+    }
+  },
+  "used_grids": {
+    "RGI2000-v7.0-G-15-05732": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-15-05732.tif",
+      "sha256": "a3eb74a01903f22764f01afdb719112d7860b3a8f818a5a9dd627a724fc9e9a8",
+      "epsg": 32645,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">9.841571691631621</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-15-05732</Item>\n  <Item name=\"lat\">28.2779625</Item>\n  <Item name=\"lon\">85.53679972649643</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.5607290938066001</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.27589213887339026</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-15-05730": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-15-05730.tif",
+      "sha256": "7928921d160b58c58867dd70af8c6e988017be0b0bd6ec3aafc7e84a3380e304",
+      "epsg": 32645,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.3140203053804282</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-15-05730</Item>\n  <Item name=\"lat\">28.302100000000003</Item>\n  <Item name=\"lon\">85.53109119548047</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.013834436600726288</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0109273712138972</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-15-05731": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-15-05731.tif",
+      "sha256": "20a4dc938210d4d8f4c489be3a991c5f27563461ddfed175721c4e10b3fbcfd1",
+      "epsg": 32645,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.281065740384995</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-15-05731</Item>\n  <Item name=\"lat\">28.299947500000002</Item>\n  <Item name=\"lon\">85.53687067876376</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.011615853156398601</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.010689823843795203</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-15-05733": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-15-05733.tif",
+      "sha256": "52fee6862a68296e602783bf91ea54ee8f945388389d2ec8f80ecaeeeb7537e3",
+      "epsg": 32645,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.3108897856086177</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-15-05733</Item>\n  <Item name=\"lat\">28.273971500000002</Item>\n  <Item name=\"lon\">85.54525325595841</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.012937989987092401</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.005841534336329577</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-15-05739": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-15-05739.tif",
+      "sha256": "b0a5f261a34b2aadc920ac3b10c2d8f2d001183464fc4dcac33031da1b2d99f7",
+      "epsg": 32645,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">4.786157716377838</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-15-05739</Item>\n  <Item name=\"lat\">28.2475205</Item>\n  <Item name=\"lon\">85.54999713610519</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.2530184988841833</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.15415240806964847</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02823": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02823.tif",
+      "sha256": "93431abc38ecfea9a322041f180adc2ea14e9a6e1da186825d7d1e5bea6b03ba",
+      "epsg": 32632,
+      "pixel_size_m": [
+        6.0,
+        6.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.022510158598218116</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02823</Item>\n  <Item name=\"lat\">46.5096755</Item>\n  <Item name=\"lon\">10.5463165</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">6.0</Item>\n  <Item name=\"resY\">6.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.0008321070188018907</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.00023370613737161213</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02821": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02821.tif",
+      "sha256": "9d4255c1e0c4fdd567a0de476a399416a29adb479cf6323ee08b2602f82fae71",
+      "epsg": 32632,
+      "pixel_size_m": [
+        54.0,
+        54.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">1.2466957003435442</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02821</Item>\n  <Item name=\"lat\">46.513329</Item>\n  <Item name=\"lon\">10.535665654460967</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Ortles Alto / Ortler Oberer</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">54.0</Item>\n  <Item name=\"resY\">54.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.05036526857567001</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.017165181196535192</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02822": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02822.tif",
+      "sha256": "278a96fb45560c70db94a4a346709924cb620f471c7f5b04f4fb4c57cd7044f6",
+      "epsg": 32632,
+      "pixel_size_m": [
+        54.0,
+        54.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.09049874945571926</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02822</Item>\n  <Item name=\"lat\">46.512795</Item>\n  <Item name=\"lon\">10.54523172037037</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Marlet (Marlet Basso II) / Marlt II</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">54.0</Item>\n  <Item name=\"resY\">54.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.003173057853334772</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0011106457038564637</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02917": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02917.tif",
+      "sha256": "29390bbcb1bbfbe924116011eaf57c955e82ec2fee2898e80561f6f13bc01132",
+      "epsg": 32632,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">3.8218887496695992</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[46.498392571717176, 46.498804490909095, 46.49890747070708, 46.499010450505054, 46.498186612121216, 46.4982895919192, 46.498392571717176, 46.49849555151516, 46.498598531313135, 46.49870151111112, 46.499010450505054, 46.4982895919192, 46.498392571717176, 46.499010450505054, 46.49736277373738, 46.49746575353535, 46.49756873333334, 46.497671713131325, 46.4977746929293, 46.49787767272728, 46.49798065252526, 46.4982895919192, 46.49849555151516, 46.498598531313135, 46.498804490909095, 46.49890747070708, 46.49705383434343, 46.49715681414142, 46.49725979393939, 46.49808363232325, 46.498186612121216, 46.498392571717176, 46.49849555151516, 46.498598531313135, 46.49870151111112, 46.498804490909095, 46.49890747070708, 46.49705383434343, 46.49715681414142, 46.49890747070708, 46.499010450505054, 46.49911343030304, 46.49725979393939, 46.49736277373738, 46.49746575353535, 46.49756873333334, 46.497671713131325, 46.4977746929293, 46.49870151111112, 46.498804490909095, 46.49890747070708, 46.49787767272728, 46.49870151111112, 46.498804490909095, 46.49798065252526, 46.49808363232325, 46.498186612121216, 46.49870151111112, 46.4982895919192, 46.498392571717176, 46.49870151111112, 46.49849555151516, 46.49870151111112, 46.498598531313135, 46.49870151111112, 46.498804490909095, 46.49890747070708, 46.49911343030304, 46.498598531313135, 46.499010450505054, 46.49911343030304, 46.49921641010101, 46.49798065252526, 46.49808363232325, 46.498186612121216, 46.4982895919192, 46.498392571717176, 46.49849555151516, 46.498598531313135, 46.49870151111112, 46.498804490909095, 46.49890747070708, 46.499010450505054, 46.49911343030304, 46.49756873333334, 46.497671713131325, 46.4977746929293, 46.49787767272728, 46.49798065252526, 46.498598531313135, 46.49870151111112, 46.49489125858587, 46.49499423838384, 46.49509721818183, 46.495303177777785, 46.49540615757576, 46.49550913737375, 46.49561211717172, 46.4957150969697, 46.49581807676768, 46.49612701616162, 46.4962299959596, 46.49633297575758, 46.49643595555556, 46.49715681414142, 46.49725979393939, 46.49736277373738, 46.49746575353535, 46.498598531313135, 46.49509721818183, 46.4952001979798, 46.495303177777785, 46.49592105656566, 46.49602403636364, 46.49653893535354, 46.49664191515152, 46.4967448949495, 46.49684787474747, 46.49695085454546, 46.49705383434343, 46.498598531313135, 46.495303177777785, 46.49540615757576, 46.49550913737375, 46.49561211717172, 46.49849555151516, 46.498598531313135, 46.4957150969697, 46.49581807676768, 46.49592105656566, 46.49602403636364, 46.49849555151516, 46.49612701616162, 46.4962299959596, 46.498392571717176, 46.49633297575758, 46.49643595555556, 46.49653893535354, 46.49664191515152, 46.4967448949495, 46.4967448949495, 46.49684787474747, 46.49695085454546, 46.49705383434343, 46.49715681414142, 46.49725979393939, 46.49736277373738, 46.49746575353535, 46.49746575353535, 46.49756873333334, 46.49756873333334, 46.497671713131325, 46.4977746929293, 46.4977746929293, 46.49468529898991, 46.49478827878788, 46.49489125858587, 46.49499423838384, 46.49509721818183, 46.4977746929293, 46.49468529898991, 46.49478827878788, 46.49489125858587, 46.4952001979798, 46.495303177777785, 46.49540615757576, 46.4977746929293, 46.49447933939395, 46.49458231919192, 46.49550913737375, 46.49561211717172, 46.497671713131325, 46.49427337979799, 46.49437635959596, 46.49561211717172, 46.4957150969697, 46.49581807676768, 46.497671713131325, 46.4941704, 46.49427337979799, 46.49581807676768, 46.49592105656566, 46.497671713131325, 46.4941704, 46.49592105656566, 46.49602403636364, 46.49612701616162, 46.4962299959596, 46.49633297575758, 46.49643595555556, 46.49756873333334, 46.497671713131325, 46.494067420202015, 46.4941704, 46.49653893535354, 46.49664191515152, 46.4967448949495, 46.49736277373738, 46.49746575353535, 46.49756873333334, 46.494067420202015, 46.49684787474747, 46.49705383434343, 46.49715681414142, 46.49725979393939, 46.494067420202015, 46.49695085454546, 46.49705383434343, 46.49396444040404, 46.49684787474747, 46.49375848080808, 46.493861460606055, 46.49375848080808, 46.493655501010096, 46.49375848080808, 46.493655501010096, 46.49355252121212, 46.493655501010096, 46.49355252121212, 46.49344954141414, 46.49344954141414, 46.49334656161616, 46.49344954141414, 46.49303762222222, 46.493140602020205, 46.49324358181818, 46.492934642424245, 46.49303762222222, 46.49283166262626, 46.492934642424245, 46.492934642424245, 46.49303762222222, 46.49303762222222, 46.49303762222222, 46.492728682828286, 46.492934642424245, 46.49303762222222, 46.49241974343434, 46.49252272323233, 46.4926257030303, 46.492728682828286, 46.49283166262626, 46.49200782424242, 46.49211080404041, 46.49241974343434, 46.4926257030303, 46.492728682828286, 46.49221378383838, 46.49231676363637, 46.49241974343434, 46.49252272323233, 46.492728682828286, 46.49283166262626, 46.492934642424245, 46.49221378383838, 46.49231676363637, 46.49241974343434, 46.4926257030303, 46.49283166262626, 46.49252272323233, 46.4926257030303, 46.49252272323233, 46.4926257030303, 46.49200782424242, 46.49211080404041, 46.49221378383838, 46.49231676363637, 46.49241974343434, 46.49169888484849, 46.49180186464646, 46.49190484444445, 46.49180186464646, 46.49190484444445, 46.49200782424242, 46.49211080404041, 46.49221378383838, 46.49231676363637, 46.49231676363637, 46.49241974343434, 46.49252272323233, 46.4926257030303, 46.492728682828286, 46.4926257030303, 46.492728682828286, 46.49200782424242, 46.49211080404041, 46.49221378383838, 46.49231676363637, 46.49241974343434, 46.49252272323233, 46.49169888484849, 46.49180186464646, 46.49190484444445, 46.49149292525253, 46.4915959050505, 46.4915959050505, 46.49169888484849, 46.49180186464646, 46.49190484444445, 46.49200782424242, 46.49211080404041, 46.49180186464646, 46.49190484444445, 46.49200782424242, 46.49211080404041, 46.49169888484849, 46.49149292525253, 46.4915959050505, 46.49118398585858, 46.49128696565657, 46.49138994545454, 46.49149292525253, 46.49087504646465, 46.490978026262624, 46.49108100606061, 46.490772066666665, 46.49056610707071, 46.49066908686868, 46.490360147474746, 46.49046312727272, 46.49056610707071, 46.49015418787879, 46.49025716767676, 46.490360147474746, 46.48994822828283, 46.4900512080808, 46.49015418787879, 46.48974226868687, 46.48984524848484, 46.48963928888888, 46.48953630909091, 46.48943332929292, 46.48922736969696, 46.48933034949495, 46.48912438989899, 46.48922736969696, 46.48922736969696, 46.48922736969696, 46.48933034949495, 46.48933034949495, 46.48933034949495, 46.48933034949495, 46.48943332929292, 46.48933034949495]</Item>\n  <Item name=\"ground_truth_lons\">[10.558618603535354, 10.558618603535354, 10.558618603535354, 10.558618603535354, 10.55883861060606, 10.55883861060606, 10.55883861060606, 10.55883861060606, 10.55883861060606, 10.55883861060606, 10.55883861060606, 10.559058617676769, 10.559058617676769, 10.559058617676769, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559278624747474, 10.559498631818183, 10.559498631818183, 10.559498631818183, 10.559498631818183, 10.559498631818183, 10.559498631818183, 10.559498631818183, 10.559498631818183, 10.559498631818183, 10.559498631818183, 10.559498631818183, 10.559718638888889, 10.559718638888889, 10.559718638888889, 10.559718638888889, 10.559718638888889, 10.559938645959594, 10.559938645959594, 10.559938645959594, 10.559938645959594, 10.559938645959594, 10.559938645959594, 10.559938645959594, 10.559938645959594, 10.559938645959594, 10.560158653030305, 10.560158653030305, 10.560158653030305, 10.560378660101009, 10.560378660101009, 10.560378660101009, 10.560378660101009, 10.560598667171718, 10.560598667171718, 10.560598667171718, 10.560818674242425, 10.560818674242425, 10.561038681313132, 10.561038681313132, 10.561038681313132, 10.561038681313132, 10.561038681313132, 10.561258688383838, 10.561258688383838, 10.561258688383838, 10.561258688383838, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561478695454548, 10.561698702525252, 10.561698702525252, 10.561698702525252, 10.561698702525252, 10.561698702525252, 10.561698702525252, 10.561698702525252, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.56191870959596, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562138716666666, 10.562358723737372, 10.562358723737372, 10.562358723737372, 10.562358723737372, 10.562358723737372, 10.562358723737372, 10.56257873080808, 10.56257873080808, 10.56257873080808, 10.56257873080808, 10.56257873080808, 10.562798737878786, 10.562798737878786, 10.562798737878786, 10.563018744949495, 10.563018744949495, 10.5632387520202, 10.5632387520202, 10.5632387520202, 10.56345875909091, 10.56345875909091, 10.56345875909091, 10.563678766161615, 10.563678766161615, 10.563898773232324, 10.56411878030303, 10.56433878737374, 10.564558794444444, 10.56477880151515, 10.56499880858586, 10.56499880858586, 10.56499880858586, 10.565218815656564, 10.565438822727272, 10.565438822727272, 10.565438822727272, 10.565438822727272, 10.565438822727272, 10.565438822727272, 10.56565882979798, 10.56565882979798, 10.56565882979798, 10.56565882979798, 10.56565882979798, 10.56565882979798, 10.56565882979798, 10.565878836868688, 10.565878836868688, 10.565878836868688, 10.565878836868688, 10.565878836868688, 10.566098843939391, 10.566098843939391, 10.566098843939391, 10.566098843939391, 10.566098843939391, 10.566098843939391, 10.566318851010102, 10.566318851010102, 10.566318851010102, 10.566318851010102, 10.566318851010102, 10.566538858080808, 10.566538858080808, 10.566538858080808, 10.566538858080808, 10.566538858080808, 10.566538858080808, 10.566538858080808, 10.566538858080808, 10.566538858080808, 10.566758865151517, 10.566758865151517, 10.566758865151517, 10.566758865151517, 10.566758865151517, 10.566758865151517, 10.566758865151517, 10.566758865151517, 10.566978872222222, 10.566978872222222, 10.566978872222222, 10.566978872222222, 10.566978872222222, 10.567198879292928, 10.567198879292928, 10.567198879292928, 10.567418886363637, 10.567418886363637, 10.567638893434342, 10.567638893434342, 10.567858900505051, 10.568078907575757, 10.568078907575757, 10.568298914646466, 10.568518921717173, 10.568518921717173, 10.56873892878788, 10.568958935858586, 10.569178942929296, 10.56939895, 10.56939895, 10.569618957070706, 10.569618957070706, 10.569618957070706, 10.569838964141416, 10.569838964141416, 10.57005897121212, 10.57005897121212, 10.570278978282827, 10.570278978282827, 10.570498985353534, 10.570718992424244, 10.570938999494947, 10.570938999494947, 10.570938999494947, 10.571159006565658, 10.571159006565658, 10.571159006565658, 10.571159006565658, 10.571159006565658, 10.571379013636363, 10.571379013636363, 10.571379013636363, 10.571379013636363, 10.571379013636363, 10.571599020707072, 10.571599020707072, 10.571599020707072, 10.571599020707072, 10.571599020707072, 10.571599020707072, 10.571599020707072, 10.571819027777778, 10.571819027777778, 10.571819027777778, 10.571819027777778, 10.571819027777778, 10.572039034848483, 10.572039034848483, 10.572259041919192, 10.572259041919192, 10.572479048989898, 10.572479048989898, 10.572479048989898, 10.572479048989898, 10.572479048989898, 10.572699056060609, 10.572699056060609, 10.572699056060609, 10.572919063131312, 10.572919063131312, 10.572919063131312, 10.57313907020202, 10.57313907020202, 10.57313907020202, 10.573359077272729, 10.573359077272729, 10.573359077272729, 10.573579084343436, 10.573579084343436, 10.57379909141414, 10.57379909141414, 10.57401909848485, 10.57401909848485, 10.57401909848485, 10.57401909848485, 10.57401909848485, 10.57401909848485, 10.574239105555556, 10.574239105555556, 10.574239105555556, 10.57445911262626, 10.57445911262626, 10.57467911969697, 10.57467911969697, 10.57467911969697, 10.574899126767676, 10.574899126767676, 10.575119133838385, 10.57533914090909, 10.57533914090909, 10.57533914090909, 10.57533914090909, 10.5755591479798, 10.575779155050505, 10.575779155050505, 10.575999162121214, 10.575999162121214, 10.575999162121214, 10.575999162121214, 10.57621916919192, 10.57621916919192, 10.57621916919192, 10.576439176262628, 10.576659183333334, 10.576659183333334, 10.57687919040404, 10.57687919040404, 10.57687919040404, 10.577099197474748, 10.577099197474748, 10.577099197474748, 10.577319204545454, 10.577319204545454, 10.577319204545454, 10.577539211616164, 10.577539211616164, 10.577759218686868, 10.577979225757575, 10.578199232828284, 10.578419239898992, 10.578419239898992, 10.578639246969695, 10.578639246969695, 10.578859254040406, 10.579079261111112, 10.579079261111112, 10.579299268181815, 10.579519275252526, 10.579739282323231, 10.57995928939394, 10.580179296464646]</Item>\n  <Item name=\"ground_truth_meas\">[11.0, 15.0, 17.0, 22.0, 17.0, 18.0, 14.0, 11.0, 13.0, 14.0, 17.0, 16.0, 16.0, 18.0, 18.0, 18.0, 17.0, 18.0, 19.5, 20.0, 20.0, 20.0, 15.0, 16.0, 20.0, 20.0, 14.0, 14.5, 17.0, 20.0, 19.5, 21.0, 22.0, 19.0, 18.0, 17.0, 20.0, 15.0, 15.0, 19.5, 18.0, 19.5, 14.0, 15.0, 16.0, 15.0, 15.5, 15.0, 20.0, 20.0, 18.0, 16.0, 23.0, 21.0, 18.0, 17.0, 18.0, 23.5, 17.0, 17.5, 23.0, 19.5, 22.0, 19.0, 19.5, 19.0, 17.0, 18.0, 18.0, 17.0, 20.0, 20.0, 15.0, 15.0, 15.0, 15.0, 16.0, 16.0, 15.0, 16.5, 17.0, 19.0, 20.0, 20.0, 15.0, 15.0, 15.0, 17.0, 18.0, 16.0, 15.5, 13.0, 14.0, 15.0, 18.0, 18.0, 18.0, 18.0, 20.0, 19.0, 15.0, 14.0, 14.0, 14.0, 13.0, 13.0, 15.0, 15.0, 15.0, 16.0, 17.0, 14.0, 19.0, 16.0, 14.0, 14.0, 14.0, 14.0, 15.0, 14.0, 16.0, 15.0, 16.0, 17.0, 17.0, 16.0, 16.0, 17.0, 17.5, 19.0, 19.0, 16.0, 17.0, 15.0, 14.0, 15.0, 17.0, 18.0, 17.0, 18.0, 18.0, 18.0, 18.0, 18.0, 17.0, 17.0, 17.5, 18.0, 17.0, 17.0, 17.0, 18.0, 18.0, 18.5, 11.0, 19.0, 18.0, 19.0, 19.0, 17.0, 6.0, 9.0, 8.0, 19.0, 19.0, 19.0, 16.5, 6.0, 6.0, 18.0, 18.0, 17.0, 7.0, 6.0, 19.0, 19.0, 19.0, 19.0, 9.0, 8.0, 19.0, 19.0, 18.0, 9.0, 19.0, 20.0, 20.0, 20.0, 19.0, 19.0, 17.0, 16.0, 10.0, 10.0, 18.0, 19.0, 18.5, 18.0, 18.0, 18.0, 11.0, 18.0, 19.0, 19.0, 17.5, 11.0, 19.0, 17.5, 11.5, 17.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 11.0, 11.0, 10.0, 9.5, 9.0, 10.0, 9.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 17.5, 20.0, 22.0, 22.0, 21.0, 20.0, 22.0, 22.0, 19.5, 18.0, 18.0, 20.0, 19.0, 19.5, 18.0, 18.0, 20.0, 20.0, 21.0, 22.0, 21.5, 17.0, 17.0, 17.0, 21.0, 21.0, 17.0, 17.0, 22.0, 18.5, 19.0, 19.5, 22.0, 22.0, 23.0, 20.5, 25.0, 24.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 18.0, 16.0, 16.0, 18.0, 11.0, 12.5, 8.0, 8.0, 10.0, 11.5, 12.0, 13.5, 13.0, 13.0, 13.0, 13.0, 16.666666666666668, 24.0, 23.0, 26.0, 26.0, 25.0, 25.0, 29.0, 28.0, 26.5, 30.5, 33.0, 32.0, 39.0, 37.0, 35.0, 44.0, 43.0, 41.0, 48.0, 46.0, 45.0, 52.0, 51.5, 52.0, 52.0, 52.0, 51.0, 51.0, 51.0, 51.0, 52.0, 52.0, 50.0, 48.0, 45.0, 43.0, 44.0, 46.5]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02917</Item>\n  <Item name=\"lat\">46.4949425</Item>\n  <Item name=\"lon\">10.570528250254716</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Solda / Sulden</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.09001280458094808</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.14038852284488562</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02824": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02824.tif",
+      "sha256": "97d38ec5d634ed3fe2f2b688289b1529193b8023b707994bb1927be1ad986f7b",
+      "epsg": 32632,
+      "pixel_size_m": [
+        12.0,
+        12.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.09724407924866074</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02824</Item>\n  <Item name=\"lat\">46.506601</Item>\n  <Item name=\"lon\">10.55405</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Solda III / Sulden III</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">12.0</Item>\n  <Item name=\"resY\">12.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.004053502812314828</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.001554383567423872</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02826": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02826.tif",
+      "sha256": "ce165bc477ef170ca79470ce8f5de5e6ec629f697f19fb40f60ec3024b43cfd9",
+      "epsg": 32632,
+      "pixel_size_m": [
+        10.0,
+        10.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.045019306357246366</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02826</Item>\n  <Item name=\"lat\">46.515563</Item>\n  <Item name=\"lon\">10.549025531481483</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Marlet (Marlet Alto) / Marlt</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">10.0</Item>\n  <Item name=\"resY\">10.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.0007412952424531913</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0008695129582369967</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02819": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02819.tif",
+      "sha256": "d8cbc4bd7ffdb6968ccd3f0d2e0924e94922b4513d65f9953c864887fa4ed237",
+      "epsg": 32632,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">3.220035774740908</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02819</Item>\n  <Item name=\"lat\">46.506881</Item>\n  <Item name=\"lon\">10.512608857407407</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Ortles Basso / Ortler Niederer</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.06258682689281696</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.04073610281769287</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02825": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02825.tif",
+      "sha256": "5281f7abff75888be02d0b0dc89f1ec665c304d2ece20f7753751d842c1753e2",
+      "epsg": 32632,
+      "pixel_size_m": [
+        22.0,
+        22.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.30740245997235577</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02825</Item>\n  <Item name=\"lat\">46.5124175</Item>\n  <Item name=\"lon\">10.560554348704661</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Finimondo / Ende der Welt</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">22.0</Item>\n  <Item name=\"resY\">22.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.008288493499848917</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.006232447687630919</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02827": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02827.tif",
+      "sha256": "a9195942367c9d42e9ac25afef95607043fbb02e7aa879c4e3d7f8ef8fdb2dc6",
+      "epsg": 32632,
+      "pixel_size_m": [
+        27.0,
+        27.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.2991044849179509</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02827</Item>\n  <Item name=\"lat\">46.521955500000004</Item>\n  <Item name=\"lon\">10.549580443035257</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Marlet (Marlet Basso I) / Marlt I</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">27.0</Item>\n  <Item name=\"resY\">27.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.008210541593682372</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.005613431973896259</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02918": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02918.tif",
+      "sha256": "73b1c35f70521f2b85c19c03a5077c2033fefdde07462d5ab7b7f732b68f33fe",
+      "epsg": 32632,
+      "pixel_size_m": [
+        51.0,
+        51.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">1.1182660169292598</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02918</Item>\n  <Item name=\"lat\">46.491883</Item>\n  <Item name=\"lon\">10.534475402726146</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Zebrù Ovest / Zebrù</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">51.0</Item>\n  <Item name=\"resY\">51.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.02125433706010354</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.01099493506570249</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02830": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02830.tif",
+      "sha256": "52637aee2c4f166a2808a67bb65cfbf25f397734ffee586388d9a7ea07e493fd",
+      "epsg": 32632,
+      "pixel_size_m": [
+        46.0,
+        46.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">1.030068531299083</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02830</Item>\n  <Item name=\"lat\">46.4838635</Item>\n  <Item name=\"lon\">10.5468554</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Zebrù Est</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">46.0</Item>\n  <Item name=\"resY\">46.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.019107272389374617</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.01231392825048585</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-11-02818": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-11-02818.tif",
+      "sha256": "47f15b617d4fa6b6a7b462c12a0ea835e719f57c087056e0a34eac1eb6367feb",
+      "epsg": 32632,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">1.0718080807980113</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-11-02818</Item>\n  <Item name=\"lat\">46.504059</Item>\n  <Item name=\"lon\">10.5017779</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">Trafoi / Trafoier</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.016781309105847603</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.013356594907344334</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18588": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18588.tif",
+      "sha256": "13178ed7b347367f18464540a7a7859c0ded78756d6999c6097a9111c394b2d3",
+      "epsg": 32643,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">11.744953071496196</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18588</Item>\n  <Item name=\"lat\">38.289173500000004</Item>\n  <Item name=\"lon\">75.10396477826981</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">CN5Y663E0008 Kematulejia Glacier</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.7858669577394725</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.5230774850351538</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18548": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18548.tif",
+      "sha256": "e94a40c4b8faed31d7c29094bc2d156abd054eb05b4904fef104a994e6d806df",
+      "epsg": 32643,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">45.27540567466042</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18548</Item>\n  <Item name=\"lat\">38.2504685</Item>\n  <Item name=\"lon\">75.19051227475306</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">6.621287428851582</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">2.1795677322325666</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18589": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18589.tif",
+      "sha256": "49b5a9fd974b7cd0b4692c9af52c6f6526a6f2c89c0c3336b0ec945065fb481f",
+      "epsg": 32643,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">6.6554393602138315</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18589</Item>\n  <Item name=\"lat\">38.275217</Item>\n  <Item name=\"lon\">75.09389521105525</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">CN5Y663E0010</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.4529325045402033</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.30297190491799525</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18590": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18590.tif",
+      "sha256": "08b4700f4d6658644c500ec9c6de6a30444f73787e090fa89f0af6f0aa741bef",
+      "epsg": 32643,
+      "pixel_size_m": [
+        55.0,
+        55.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">1.4017410370691972</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18590</Item>\n  <Item name=\"lat\">38.290150499999996</Item>\n  <Item name=\"lon\">75.13771548573371</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">55.0</Item>\n  <Item name=\"resY\">55.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.04636313910503928</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.04298241035851002</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18523": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18523.tif",
+      "sha256": "43d37fca7f8eeb95316b6f93aef9d64a23127f67c5cc90501a258b3bd2e007ba",
+      "epsg": 32643,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">15.427142892752439</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18523</Item>\n  <Item name=\"lat\">38.2536935</Item>\n  <Item name=\"lon\">75.04324060735877</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">1.1331370779058367</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.7879848112816756</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18521": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18521.tif",
+      "sha256": "8e871f7d5a7ffd1fb2131823051accbf38f8718809eb18c5632c3f5826d5d4f2",
+      "epsg": 32643,
+      "pixel_size_m": [
+        99.0,
+        99.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">3.6998414312953534</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18521</Item>\n  <Item name=\"lat\">38.269656499999996</Item>\n  <Item name=\"lon\">75.05700675566615</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">CN5Y663E0011</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">99.0</Item>\n  <Item name=\"resY\">99.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.19360769384162319</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.16463856103375188</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18591": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18591.tif",
+      "sha256": "c27e21eed7644ce485892382a26d7df3e11c550d8b09f83a0e8ef68685c0d069",
+      "epsg": 32643,
+      "pixel_size_m": [
+        64.0,
+        64.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">1.7470653580704292</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18591</Item>\n  <Item name=\"lat\">38.3028925</Item>\n  <Item name=\"lon\">75.12755229399441</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">64.0</Item>\n  <Item name=\"resY\">64.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.08909209895476104</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.11027511894082054</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18584": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18584.tif",
+      "sha256": "bc5b6a37bf0b38c67f8deb5121055829caabc8104dd1aa194999fa59623c64a8",
+      "epsg": 32643,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">3.4282422167618414</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18584</Item>\n  <Item name=\"lat\">38.3140845</Item>\n  <Item name=\"lon\">75.08060242955912</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">CN5Y663E0004</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.17844826295634147</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.16149340650934996</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18582": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18582.tif",
+      "sha256": "2f55bc590d3cd7afa75e9012bc33f3a963887470ab8d4f1c87526fdcbc03f458",
+      "epsg": 32643,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">6.125138885877021</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18582</Item>\n  <Item name=\"lat\">38.318871</Item>\n  <Item name=\"lon\">75.10621573540043</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">CN5Y663E0001</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.419074012792221</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.30247114875785436</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-13-18580": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-13-18580.tif",
+      "sha256": "787463adabe5109b30f3dd8527ea1f89ec7f49b2a8ad6e1d969aa56eeb8188fa",
+      "epsg": 32643,
+      "pixel_size_m": [
+        100.0,
+        100.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">3.6464392600573245</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-13-18580</Item>\n  <Item name=\"lat\">38.320972</Item>\n  <Item name=\"lon\">75.14598072025589</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">CN5Y663D0103</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">29-November-2025</Item>\n  <Item name=\"resX\">100.0</Item>\n  <Item name=\"resY\">100.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.23178319882220572</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.1681118315339845</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01698": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01698.tif",
+      "sha256": "73108f046520de9c17e16fec54ed00cb0351eb81f0e99ef2448ae62d4f794789",
+      "epsg": 32718,
+      "pixel_size_m": [
+        66.0,
+        66.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.445398097292374</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01698</Item>\n  <Item name=\"lat\">-13.317173</Item>\n  <Item name=\"lon\">-72.58937365830258</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">66.0</Item>\n  <Item name=\"resY\">66.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.014371348999113326</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.015121822319812375</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01699": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01699.tif",
+      "sha256": "172241ec3208aef1c0dbb2eceb9436d9a6a629acb5113a354c921cc76e983fca",
+      "epsg": 32718,
+      "pixel_size_m": [
+        29.0,
+        29.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.5044311866085847</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01699</Item>\n  <Item name=\"lat\">-13.310947</Item>\n  <Item name=\"lon\">-72.5922027905904</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">29.0</Item>\n  <Item name=\"resY\">29.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.014770382890146445</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.015248124819271314</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01700": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01700.tif",
+      "sha256": "0fe85511f907b6a276b7598d34a84cf2d9e502106adaa675d85130e8b54783b1",
+      "epsg": 32718,
+      "pixel_size_m": [
+        66.0,
+        66.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.6056818473598226</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01700</Item>\n  <Item name=\"lat\">-13.306849</Item>\n  <Item name=\"lon\">-72.58587762332235</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">66.0</Item>\n  <Item name=\"resY\">66.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.019200535700208847</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.02147907328012548</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01691": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01691.tif",
+      "sha256": "e1c0a04daf4aa644207c1ca305cddd6bcc3079cd3276bd079cfa68387775d26c",
+      "epsg": 32718,
+      "pixel_size_m": [
+        66.0,
+        66.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.24938585391313697</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01691</Item>\n  <Item name=\"lat\">-13.313311500000001</Item>\n  <Item name=\"lon\">-72.57958610654981</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">66.0</Item>\n  <Item name=\"resY\">66.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.007856144743037537</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.008597300830579786</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01693": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01693.tif",
+      "sha256": "6344dbbbfe18ac99e9be98bae4752fc88bc6c7ce6affbf923482a85b6896959d",
+      "epsg": 32718,
+      "pixel_size_m": [
+        41.0,
+        41.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.08354738502029702</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01693</Item>\n  <Item name=\"lat\">-13.319811999999999</Item>\n  <Item name=\"lon\">-72.57949507194485</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">41.0</Item>\n  <Item name=\"resY\">41.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.0018144491976875067</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0020102237281350204</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01690": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01690.tif",
+      "sha256": "2d6033fc2dfda6952d023b751abb0f610545c0a98390b52d787762a6cb2b625d",
+      "epsg": 32718,
+      "pixel_size_m": [
+        6.0,
+        6.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.02968085010531039</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01690</Item>\n  <Item name=\"lat\">-13.3093695</Item>\n  <Item name=\"lon\">-72.57838003748651</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">6.0</Item>\n  <Item name=\"resY\">6.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.0007845965650420828</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0006188512047094446</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01695": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01695.tif",
+      "sha256": "1107906c8193562b4080e8a4cde0e483b01bbe3eaa30a64cb9bb12667611467a",
+      "epsg": 32718,
+      "pixel_size_m": [
+        41.0,
+        41.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.20153247252110262</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01695</Item>\n  <Item name=\"lat\">-13.323334</Item>\n  <Item name=\"lon\">-72.57837927124322</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">41.0</Item>\n  <Item name=\"resY\">41.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.0063703656806136455</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0019750559644746107</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01692": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01692.tif",
+      "sha256": "3efff13d53267cb7589803c01bcc24fec362c906aae1d5a8aea3bdcfd4581cd7",
+      "epsg": 32718,
+      "pixel_size_m": [
+        4.0,
+        4.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.018891181612487935</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01692</Item>\n  <Item name=\"lat\">-13.317093</Item>\n  <Item name=\"lon\">-72.57816506150061</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">4.0</Item>\n  <Item name=\"resY\">4.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.0005459773565414216</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0004941113316015209</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01689": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01689.tif",
+      "sha256": "8afe30a4fe1eec65f31f6397154bdbd9792b75b514643835250eeff114824604",
+      "epsg": 32718,
+      "pixel_size_m": [
+        30.0,
+        30.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.17607577779102826</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01689</Item>\n  <Item name=\"lat\">-13.30462</Item>\n  <Item name=\"lon\">-72.57773502990467</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">30.0</Item>\n  <Item name=\"resY\">30.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.004049916432137199</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0022216872461106514</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01694": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01694.tif",
+      "sha256": "fbb6f975b8cbc382f115d1fd960aaf86e0c1be572f55b2c8aa927f68235420dc",
+      "epsg": 32718,
+      "pixel_size_m": [
+        12.0,
+        12.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.09442802819303298</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01694</Item>\n  <Item name=\"lat\">-13.321131999999999</Item>\n  <Item name=\"lon\">-72.57632555604243</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">12.0</Item>\n  <Item name=\"resY\">12.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.002350571142676606</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0009094201676685917</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01701": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01701.tif",
+      "sha256": "c74634da3c7bdc219fc22b621ca3f2ddd220848850fa4c2163093b0984af2224",
+      "epsg": 32718,
+      "pixel_size_m": [
+        14.0,
+        14.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.1258968957271729</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01701</Item>\n  <Item name=\"lat\">-13.302904</Item>\n  <Item name=\"lon\">-72.59684949999999</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">14.0</Item>\n  <Item name=\"resY\">14.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.004653290779281155</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0009365601615071869</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01685": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01685.tif",
+      "sha256": "9a8ff016cb110ccd505c3bb2e86aea613c27777575e8427f02ea265d6196393e",
+      "epsg": 32718,
+      "pixel_size_m": [
+        30.0,
+        30.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.1294449477887781</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01685</Item>\n  <Item name=\"lat\">-13.2998255</Item>\n  <Item name=\"lon\">-72.58071223608823</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">30.0</Item>\n  <Item name=\"resY\">30.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.005044888538476238</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0030333808794596497</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01686": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01686.tif",
+      "sha256": "cd37787e4b739dc777381a215f8ed03ec0165fd0b348bef4c2bcddcb3496b4fb",
+      "epsg": 32718,
+      "pixel_size_m": [
+        30.0,
+        30.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.39871642441872013</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01686</Item>\n  <Item name=\"lat\">-13.296264</Item>\n  <Item name=\"lon\">-72.58432210238335</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">30.0</Item>\n  <Item name=\"resY\">30.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.01205970245300026</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.013490546642141554</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01684": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01684.tif",
+      "sha256": "ea7a4c0e81f1d4bd50c0267ce37ac08ac1c203c915f2cdc8842e5455b337aa8c",
+      "epsg": 32718,
+      "pixel_size_m": [
+        30.0,
+        30.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.07573524260429892</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01684</Item>\n  <Item name=\"lat\">-13.299883999999999</Item>\n  <Item name=\"lon\">-72.57864103213909</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">30.0</Item>\n  <Item name=\"resY\">30.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.0021157011679830496</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.000883502327517495</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01696": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01696.tif",
+      "sha256": "081b0dfa7905ea216b3cd5dd1ed62d312ace0d3f82ba9b549d70c97e23fcce3f",
+      "epsg": 32718,
+      "pixel_size_m": [
+        41.0,
+        41.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.19758274515620425</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01696</Item>\n  <Item name=\"lat\">-13.326830000000001</Item>\n  <Item name=\"lon\">-72.57654514698646</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">41.0</Item>\n  <Item name=\"resY\">41.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.006574670677939265</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0016627783582368208</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01697": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01697.tif",
+      "sha256": "f908f22b630757af2fb7da7a2bd3d1272acbd1e2e9a7076677d4c1fb03f9a819",
+      "epsg": 32718,
+      "pixel_size_m": [
+        41.0,
+        41.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.10449287835933786</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01697</Item>\n  <Item name=\"lat\">-13.325691500000001</Item>\n  <Item name=\"lon\">-72.57215203211699</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">41.0</Item>\n  <Item name=\"resY\">41.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.003032899877385851</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.0011742240143064412</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01683": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01683.tif",
+      "sha256": "d05cd10f412855d55011a33f4d54de74fac5b3cd66896a17dfe5f1d9847ba138",
+      "epsg": 32718,
+      "pixel_size_m": [
+        14.0,
+        14.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.08872313768921056</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01683</Item>\n  <Item name=\"lat\">-13.3012165</Item>\n  <Item name=\"lon\">-72.57500168133896</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">14.0</Item>\n  <Item name=\"resY\">14.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.002366690074425037</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.003306868377051187</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    },
+    "RGI2000-v7.0-G-16-01655": {
+      "file": "data/iceboost_grids/RGI2000-v7.0-G-16-01655.tif",
+      "sha256": "494be63a3795c142ca4fff3baecf8d04180c579d240aecc7455947e2d7298f11",
+      "epsg": 32718,
+      "pixel_size_m": [
+        33.0,
+        33.0
+      ],
+      "gdal_metadata": "<GDALMetadata>\n  <Item name=\"area\">0.21207710454241174</Item>\n  <Item name=\"author\">Niccolò Maffezzoli, University of California Irvine</Item>\n  <Item name=\"ground_truth_lats\">[]</Item>\n  <Item name=\"ground_truth_lons\">[]</Item>\n  <Item name=\"ground_truth_meas\">[]</Item>\n  <Item name=\"h_wgs84\">Tandem-X Edited DEM v1, 30m</Item>\n  <Item name=\"id\">RGI2000-v7.0-G-16-01655</Item>\n  <Item name=\"lat\">-13.333003999999999</Item>\n  <Item name=\"lon\">-72.57108644649446</Item>\n  <Item name=\"method\">ICEBOOST v2.0 model</Item>\n  <Item name=\"name\">None</Item>\n  <Item name=\"n_geoid\">EIGEN-6C4 geoid height, m</Item>\n  <Item name=\"production_date\">28-November-2025</Item>\n  <Item name=\"resX\">33.0</Item>\n  <Item name=\"resY\">33.0</Item>\n  <Item name=\"units_area\">km2</Item>\n  <Item name=\"units_thickness\">m</Item>\n  <Item name=\"units_volume\">km3</Item>\n  <Item name=\"volume\">0.0056188974778264246</Item>\n  <Item name=\"volume_bsl\">0.0</Item>\n  <Item name=\"volume_bsl_error\">0.0</Item>\n  <Item name=\"volume_error\">0.007073281903257487</Item>\n  <Item name=\"_FillValue\" sample=\"0\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">thickness</Item>\n  <Item name=\"_FillValue\" sample=\"1\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">thickness_err</Item>\n  <Item name=\"_FillValue\" sample=\"2\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">jensen_gap</Item>\n  <Item name=\"_FillValue\" sample=\"3\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">h_wgs84</Item>\n  <Item name=\"_FillValue\" sample=\"4\">nan</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">n_geoid</Item>\n</GDALMetadata>"
+    }
+  }
+}

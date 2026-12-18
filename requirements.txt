@@ -1,0 +1,17 @@
+# Python 3.12. Ranges are compatibility requirements, not a historical lockfile.
+numpy>=1.26,<3
+pandas>=2.2,<4
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+joblib>=1.4,<2
+openpyxl>=3.1,<4
+netCDF4>=1.6,<2
+tifffile>=2023.4.12
+imagecodecs>=2024.1
+pyproj>=3.6,<4
+fsspec>=2024.6
+h5py>=3.11,<4
+aiohttp>=3.9,<4
+# Plotting modules are in the accompanying figure_sources package.
+matplotlib>=3.8,<4
+Pillow>=10

@@ -1,0 +1,156 @@
+{
+ "mode": "run",
+ "n_first_reported": 3,
+ "n_risk_units": 132167,
+ "max_abs_diff_vs_frozen": {
+  "B0": 9.999054535747565e-17,
+  "B1": 9.999054535747565e-17,
+  "B2": 9.999054535747565e-17,
+  "FULL": 9.999054535747565e-17
+ },
+ "events": [
+  {
+   "event_id": "A3_Suldenferner",
+   "rgi_id": "RGI2000-v7.0-G-11-02917",
+   "o2region": "11-01",
+   "pct_B0": 0.15304948216340622,
+   "pct_B1": 0.9453394706559264,
+   "pct_B2": 0.9649021864211738,
+   "pct_FULL": 0.9631760644418872
+  },
+  {
+   "event_id": "A11_MuztaghAta2",
+   "rgi_id": "RGI2000-v7.0-G-13-18588",
+   "o2region": "13-02",
+   "pct_B0": 0.5222106842044537,
+   "pct_B1": 0.9882312218760817,
+   "pct_B2": 0.9973462559132341,
+   "pct_FULL": 0.9974616360909195
+  },
+  {
+   "event_id": "A1_LangtangLirung",
+   "rgi_id": "RGI2000-v7.0-G-15-05732",
+   "o2region": "15-01",
+   "pct_B0": 0.7421326692325108,
+   "pct_B1": 0.9818881593841974,
+   "pct_B2": 0.9956984378537469,
+   "pct_FULL": 0.996604029884537
+  }
+ ],
+ "top10": {
+  "B0": 0,
+  "B1": 3,
+  "B2": 3,
+  "FULL": 3
+ },
+ "top1": {
+  "B0": 0,
+  "B1": 0,
+  "B2": 2,
+  "FULL": 2
+ },
+ "G_descriptive": {
+  "B1_vs_B0": 1.6909447094139658,
+  "B2_vs_B0": 2.182623070886152,
+  "FULL_vs_B2": 0.167768661799338
+ },
+ "ambiguous": [
+  {
+   "event_id": "A9_Humantay",
+   "candidates": {
+    "RGI2000-v7.0-G-16-01698": {
+     "B0": 0.680327868852459,
+     "B2": 0.6861137897782064
+    },
+    "RGI2000-v7.0-G-16-01699": {
+     "B0": 0.6759884281581485,
+     "B2": 0.6885245901639344
+    },
+    "RGI2000-v7.0-G-16-01700": {
+     "B0": 0.6817743490838959,
+     "B2": 0.7931533269045323
+    },
+    "RGI2000-v7.0-G-16-01691": {
+     "B0": 0.6798457087753134,
+     "B2": 0.5400192864030858
+    },
+    "RGI2000-v7.0-G-16-01693": "not in 2026 risk set",
+    "RGI2000-v7.0-G-16-01690": "not in 2026 risk set",
+    "RGI2000-v7.0-G-16-01695": {
+     "B0": 0.6398264223722275,
+     "B2": 0.5395371263259402
+    },
+    "RGI2000-v7.0-G-16-01692": "not in 2026 risk set"
+   }
+  }
+ ],
+ "not_first_reported": [
+  {
+   "event_id": "A4_WeisshornEast",
+   "rgi_id": "RGI2000-v7.0-G-11-00937",
+   "decision": "contains",
+   "in_units": true,
+   "prior_events": "Bis (Weisshorn)-2019 (2019); Bis (Weisshorn)-2018 (2018); Bis (Weisshorn)-2013 (2013); Bis-December 2012 (2012); Bis-January 2012 (2012); Bis (Weisshorn)-February 2007 (2007); Bis-January 2007 (2007); Bis (Weisshorn)-2005 (2005); Bis (Weisshorn)-1999 (1999); Bis (Weisshorn)-1986 (1986); Bis (Weisshorn)-1980 (1980); Bis (Weisshorn)-1977 (1977); Bis (Weisshorn)-1973 (1973); Bis-1963 (1963); Bis-1955 (1955); Bis-1952 (1952); Bis-1946 (1946); Bis-1918 (1918)"
+  },
+  {
+   "event_id": "A5_KhumbuIcefall",
+   "rgi_id": "RGI2000-v7.0-G-15-08331",
+   "decision": "named",
+   "in_units": true,
+   "prior_events": ""
+  },
+  {
+   "event_id": "A12_Planpincieux",
+   "rgi_id": "RGI2000-v7.0-G-11-00703",
+   "decision": "named",
+   "in_units": true,
+   "prior_events": "Planpincieux-2022 (2022); Planpincieux-August 2020 (2020); Planpincieux-July 2020 (2020); Planpincieux-June 2020 (2020); Planpincieux-August 2019 (2019); Planpincieux-July 2019 (2019); Planpincieux-October 2018 (2018); Planpincieux-August 2018 (2018); Planpincieux-October 2017 (2017); Planpincieux-29 August 2017 (2017); Planpincieux-1 August 2017 (2017); Planpincieux-2016 (2016); Planpincieux-2015 (2015); Planpincieux-2014 (2014); Planpincieux-2005 (2005); Planpincieux-1998 (1998); The Whymper Serac-November 2020 (2020); The Whymper Serac-October 2020 (2020); The Whymper Serac-2017 (2017); The Whymper Serac-2014 (2014); The Whymper Serac-2010 (2010); The Whymper Serac-1998 (1998); The Whymper Serac-1997 (1997); The Whymper Serac-1996 (1996); The Whymper Serac-1993 (1993); The Whymper Serac-1952 (1952)"
+  }
+ ],
+ "test_B2_vs_B0": {
+  "base": "B0",
+  "full": "B2",
+  "block": [
+   "log_area",
+   "relief",
+   "slope_deg",
+   "zmax_m"
+  ],
+  "kind": "row",
+  "B": 999,
+  "seed": [
+   20261014,
+   60
+  ],
+  "G": {
+   "all": 2.182623070886152
+  },
+  "p": {
+   "all": 0.001
+  },
+  "n_failed": 0,
+  "Gperm_mean": {
+   "all": -0.01792346088307147
+  },
+  "Gperm_q95": {
+   "all": 0.12613263181997447
+  },
+  "C_base": 1.0,
+  "C_full": 0.03162277660168379,
+  "coef_base": {
+   "log_pop50": 0.7279780509243671,
+   "win_W2": -0.998087888763423,
+   "win_W3": -0.30450325327184896
+  },
+  "coef_full": {
+   "log_pop50": 0.32650851601200065,
+   "log_area": 0.35035884329585787,
+   "relief": 0.29671273055809466,
+   "slope_deg": 0.04025850693594186,
+   "zmax_m": 0.08623009870708452,
+   "win_W2": -0.9989886673448812,
+   "win_W3": -0.3040394332816366
+  },
+  "seconds": 993.7626507282257
+ }
+}

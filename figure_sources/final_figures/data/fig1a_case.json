@@ -1,0 +1,17 @@
+{
+ "rgi_id": "RGI2000-v7.0-G-15-05732",
+ "window": "evaluation (2016-2025)",
+ "terminus_temperature_C": 2.67,
+ "warming_trend_K_per_decade": 0.56,
+ "elevation_change_rate_m_per_yr": -0.46,
+ "change_in_rate_m_per_yr": 0.07,
+ "population_within_50km": 211017,
+ "bed_slope_mean_deg": 33.3,
+ "bed_slope_lower_third_deg": 24.0,
+ "sources": {
+  "WP7/cov/cov_windows_v2.csv": "94ef4e2c7208f67030f5649da0a76884ba313accedb0a3885b855d454574b41c",
+  "WP6/cov/chelsa_tterm.csv": "9845f310bf8538bf5dca76f1d1f1843338ea6c1fbe9a7a6923ab44e64e254a27",
+  "WP6/cov/iceboost_scale.csv": "687b3003cd1d35e89589ec5257ed0d7e76bbfff05a8a7b57a84d0f78ae125c44",
+  "WP6/cov/climate_pop_dhdt.csv": "a6e612c513b39066972066834e1e9f49d9dddb1597b69007d92be6e02b70a4cd"
+ }
+}

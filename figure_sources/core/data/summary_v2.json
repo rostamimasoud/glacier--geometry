@@ -1,0 +1,40 @@
+{
+ "records": 500,
+ "no_id": 27,
+ "id_fixed": 7,
+ "undated_records": 5,
+ "year_basis": {
+  "numeric_year": 474,
+  "c_excel_serial": 11,
+  "b_date": 6,
+  "undated": 5,
+  "a_name+b_date": 2,
+  "a_name+c_excel_serial": 2
+ },
+ "loc_flag_records": 8,
+ "units_undated_hist": 4,
+ "units_loc_flag": 3,
+ "units_noid_near": 137,
+ "train_eq_first": 9,
+ "train_outline_after": 7,
+ "W1_at_risk": 132235,
+ "W1_pos": 19,
+ "W2_at_risk": 132216,
+ "W2_pos": 7,
+ "W3_at_risk": 132209,
+ "W3_pos": 14,
+ "TE_at_risk": 132195,
+ "TE_pos": 28,
+ "v1_train_pos": 32,
+ "v2_train_pos": 40,
+ "v1_test_pos": 29,
+ "v2_test_pos": 28,
+ "TE_types": {
+  "ice avalanche": 14,
+  "glacier detachment": 5,
+  "rock-ice avalanche": 3,
+  "ice avalanche (into lake)": 3,
+  "snow-ice avalanche": 3
+ },
+ "units_with_label_change": 24
+}

@@ -1,0 +1,180 @@
+{
+ "imagery": "Sentinel-2 Level-2A true-colour crops (contains modified Copernicus Sentinel data 2025), converted to luminance and blended with a multidirectional hillshade of the Copernicus GLO-30 DEM",
+ "outlines": "RGI 7.0 polygons (GLIMS web feature service); assigned glacier blue, neighbouring glaciers pale blue",
+ "global_map_n": 132167,
+ "local_maps": {
+  "A1_LangtangLirung": {
+   "projection": "EPSG:32645",
+   "map_extent_km": [
+    -6.309491197353461,
+    5.408008802646538,
+    -3.9256091562309305,
+    1.5243908437690696
+   ],
+   "locator_lonlat": [
+    85.52701,
+    28.28858
+   ],
+   "locator_basis": "source-area centroid (Rui Li arXiv 2609.04563v1)",
+   "assigned_or_candidate_glaciers": [
+    "RGI2000-v7.0-G-15-05732"
+   ],
+   "neighbouring_outlines": [
+    "RGI2000-v7.0-G-15-05730",
+    "RGI2000-v7.0-G-15-05731",
+    "RGI2000-v7.0-G-15-05733",
+    "RGI2000-v7.0-G-15-05734",
+    "RGI2000-v7.0-G-15-05735",
+    "RGI2000-v7.0-G-15-05736",
+    "RGI2000-v7.0-G-15-05737",
+    "RGI2000-v7.0-G-15-05738",
+    "RGI2000-v7.0-G-15-05739",
+    "RGI2000-v7.0-G-15-05746",
+    "RGI2000-v7.0-G-15-05747",
+    "RGI2000-v7.0-G-15-05748",
+    "RGI2000-v7.0-G-15-05751",
+    "RGI2000-v7.0-G-15-05757",
+    "RGI2000-v7.0-G-15-05760",
+    "RGI2000-v7.0-G-15-05761",
+    "RGI2000-v7.0-G-15-05762",
+    "RGI2000-v7.0-G-15-05901",
+    "RGI2000-v7.0-G-15-05913"
+   ],
+   "satellite_scene": "S2B_45RUM_20251117_0_L2A",
+   "satellite_date": "2025-11-17",
+   "satellite_sha256": "d13d7d506f25369d66778e9eb5d17fff2d50a696a75bb23769de6b4cf7bbd4e2",
+   "dem_sha256": "881ef5924be32db24b4a81dba8c58ed669205aefa14e7d0e99a67721ce2e7def",
+   "outlines_sha256": "522d3b99a14dcb1c701a4c55a4e5f9c3b53346eb49a860e128d0576ec410b2c3",
+   "contour_interval_m": 250
+  },
+  "A3_Suldenferner": {
+   "projection": "EPSG:32632",
+   "map_extent_km": [
+    -2.1552377762014974,
+    5.693822307322454,
+    -3.3257256202436984,
+    0.32499999999999996
+   ],
+   "locator_lonlat": [
+    10.545,
+    46.50889
+   ],
+   "locator_basis": "named glacier; search centre Ortler summit (Wikipedia)",
+   "assigned_or_candidate_glaciers": [
+    "RGI2000-v7.0-G-11-02917"
+   ],
+   "neighbouring_outlines": [
+    "RGI2000-v7.0-G-11-02819",
+    "RGI2000-v7.0-G-11-02821",
+    "RGI2000-v7.0-G-11-02822",
+    "RGI2000-v7.0-G-11-02823",
+    "RGI2000-v7.0-G-11-02824",
+    "RGI2000-v7.0-G-11-02825",
+    "RGI2000-v7.0-G-11-02828",
+    "RGI2000-v7.0-G-11-02829",
+    "RGI2000-v7.0-G-11-02830",
+    "RGI2000-v7.0-G-11-02831",
+    "RGI2000-v7.0-G-11-02832",
+    "RGI2000-v7.0-G-11-02833",
+    "RGI2000-v7.0-G-11-02837",
+    "RGI2000-v7.0-G-11-02838",
+    "RGI2000-v7.0-G-11-02839",
+    "RGI2000-v7.0-G-11-02840",
+    "RGI2000-v7.0-G-11-02916",
+    "RGI2000-v7.0-G-11-02918"
+   ],
+   "satellite_scene": "S2C_32TPS_20250919_0_L2A",
+   "satellite_date": "2025-09-19",
+   "satellite_sha256": "dbf9a59d1b2e5d0d0b408658bb0ef06b99bb2f436cf0095e5a5caaef9b5590b6",
+   "dem_sha256": "441fb8ae28222460e93ed381b18576eaf2aabbf60b0a04e52fbd26fab264426d",
+   "outlines_sha256": "d162d54cb7b6e922ab8afc637308bbc361b08a59377720be017cbfdeec1641e1",
+   "contour_interval_m": 250
+  },
+  "A11_MuztaghAta2": {
+   "projection": "EPSG:32643",
+   "map_extent_km": [
+    -9.08101007996284,
+    1.0189899200371588,
+    -1.1522261322022873,
+    3.5454482864023644
+   ],
+   "locator_lonlat": [
+    75.11583,
+    38.27833
+   ],
+   "locator_basis": "peak coordinates (Muztagh Ata summit; Wikipedia)",
+   "assigned_or_candidate_glaciers": [
+    "RGI2000-v7.0-G-13-18588"
+   ],
+   "neighbouring_outlines": [
+    "RGI2000-v7.0-G-13-18518",
+    "RGI2000-v7.0-G-13-18519",
+    "RGI2000-v7.0-G-13-18520",
+    "RGI2000-v7.0-G-13-18521",
+    "RGI2000-v7.0-G-13-18523",
+    "RGI2000-v7.0-G-13-18548",
+    "RGI2000-v7.0-G-13-18582",
+    "RGI2000-v7.0-G-13-18584",
+    "RGI2000-v7.0-G-13-18585",
+    "RGI2000-v7.0-G-13-18586",
+    "RGI2000-v7.0-G-13-18587",
+    "RGI2000-v7.0-G-13-18589",
+    "RGI2000-v7.0-G-13-18590",
+    "RGI2000-v7.0-G-13-18591"
+   ],
+   "satellite_scene": "S2C_43SEC_20250901_0_L2A",
+   "satellite_date": "2025-09-01",
+   "satellite_sha256": "b6cffe4db242f2e15b006668660899dd7a6eea94fe3272ea0c42d863f7f5cba8",
+   "dem_sha256": "fbee0b0d61639cba53c11cd773ff8c99ae613be54dd4de891b9dd99d9e289b27",
+   "outlines_sha256": "bb3e1ea1dd6fcbb4b86f4791ffc2c83c408df2b5bdc7ca2f416904d644e59952",
+   "contour_interval_m": 250
+  },
+  "A9_Humantay": {
+   "projection": "EPSG:32718",
+   "map_extent_km": [
+    -3.811483314269315,
+    4.088691685730684,
+    -1.8723462228253482,
+    1.8021537771746514
+   ],
+   "locator_lonlat": [
+    -72.587076,
+    -13.313348
+   ],
+   "locator_basis": "peak coordinates (Humantay summit; Wikipedia)",
+   "assigned_or_candidate_glaciers": [
+    "RGI2000-v7.0-G-16-01698",
+    "RGI2000-v7.0-G-16-01699",
+    "RGI2000-v7.0-G-16-01700",
+    "RGI2000-v7.0-G-16-01691",
+    "RGI2000-v7.0-G-16-01695"
+   ],
+   "neighbouring_outlines": [
+    "RGI2000-v7.0-G-16-01655",
+    "RGI2000-v7.0-G-16-01658",
+    "RGI2000-v7.0-G-16-01659",
+    "RGI2000-v7.0-G-16-01660",
+    "RGI2000-v7.0-G-16-01682",
+    "RGI2000-v7.0-G-16-01683",
+    "RGI2000-v7.0-G-16-01684",
+    "RGI2000-v7.0-G-16-01685",
+    "RGI2000-v7.0-G-16-01686",
+    "RGI2000-v7.0-G-16-01687",
+    "RGI2000-v7.0-G-16-01689",
+    "RGI2000-v7.0-G-16-01690",
+    "RGI2000-v7.0-G-16-01692",
+    "RGI2000-v7.0-G-16-01693",
+    "RGI2000-v7.0-G-16-01694",
+    "RGI2000-v7.0-G-16-01696",
+    "RGI2000-v7.0-G-16-01697",
+    "RGI2000-v7.0-G-16-01701"
+   ],
+   "satellite_scene": "S2C_18LYL_20250705_0_L2A",
+   "satellite_date": "2025-07-05",
+   "satellite_sha256": "019a0175640797cf8c5e2bce065779303d263778e8bca04b1a170d907cd547e5",
+   "dem_sha256": "34fb58023d8cebd839f919d4ff873dc60f96b914cc5df803fd09aebc18f21406",
+   "outlines_sha256": "f5b1d2d23332f30be60f16a293bb3d9388b97f8e304eb4c6a6eff2d86b4c6a9d",
+   "contour_interval_m": 250
+  }
+ }
+}

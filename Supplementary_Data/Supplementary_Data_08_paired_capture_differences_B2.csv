@@ -1,0 +1,5 @@
+Comparator,B2 only,Comparator only,Difference (pp),95% interval (pp)
+Area only,2,2,0.0,"[-20.8, 19.2]"
+Relief only,0,2,-7.1,"[-27.3, 0.0]"
+Area + relief (fixed),1,2,-3.6,"[-23.8, 11.8]"
+B1,4,0,14.3,"[2.9, 36.8]"

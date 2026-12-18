@@ -1,0 +1,6 @@
+Scenario,True outcome model,Null,p <= 0.05,Median p,Mean z +/- s.e.
+N1,area and population only,row,1/10,0.63,0.01 +/- 0.42
+N2,N1 + area^2 + relief x slope,row,1/10,0.28,0.47 +/- 0.32
+N2,N1 + area^2 + relief x slope,cond,3/10,0.24,1.10 +/- 0.30
+N3,N1 + spatial random field,row,0/10,0.56,-0.17 +/- 0.40
+N3,N1 + spatial random field,block,0/10,0.51,-0.22 +/- 0.41

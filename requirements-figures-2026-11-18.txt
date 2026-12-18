@@ -1,0 +1,14 @@
+# Exact environment used to render the figures of 18 November 2026 (conda env "nature-figures").
+# Python 3.12.16; build_figures.py reproduced every output byte for byte in two runs.
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.11.2
+scipy==1.13.1
+cartopy==0.26.0
+rasterio==1.5.2
+geopandas==1.2.0
+shapely==2.2.0
+pyproj==3.8.0
+scikit-image==0.26.0
+cmcrameri==1.10
+Pillow==13.0.0

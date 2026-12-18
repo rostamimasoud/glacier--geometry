@@ -1,0 +1,26 @@
+Satellite image sources | accessed 29 October 2026
+Contains modified Copernicus Sentinel data 2025.
+
+A1_LangtangLirung
+S2B_45RUM_20251117_0_L2A
+2025-11-17T05:00:49.018000Z
+https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/R/UM/2025/11/S2B_45RUM_20251117_0_L2A/TCI.tif
+Native resolution: 10 m; Level-2A TCI (B04/B03/B02).
+
+A3_Suldenferner
+S2C_32TPS_20250919_0_L2A
+2025-09-19T10:18:12.178000Z
+https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/PS/2025/9/S2C_32TPS_20250919_0_L2A/TCI.tif
+Native resolution: 10 m; Level-2A TCI (B04/B03/B02).
+
+A11_MuztaghAta2
+S2C_43SEC_20250901_0_L2A
+2025-09-01T05:58:40.636000Z
+https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/S/EC/2025/9/S2C_43SEC_20250901_0_L2A/TCI.tif
+Native resolution: 10 m; Level-2A TCI (B04/B03/B02).
+
+A9_Humantay
+S2C_18LYL_20250705_0_L2A
+2025-07-05T15:17:00.737000Z
+https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/L/YL/2025/7/S2C_18LYL_20250705_0_L2A/TCI.tif
+Native resolution: 10 m; Level-2A TCI (B04/B03/B02).

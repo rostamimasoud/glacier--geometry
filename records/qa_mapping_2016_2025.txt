@@ -1,0 +1,3 @@
+对应规则质控 (2026-10-15 12:56:09): 用 2016-2025 年 28 条已知检验事件的事件库坐标, 按第 15 节规则对应, 与事件库编号比较 (不读预测).
+qa_named: correct 26 / ambiguous 2 / wrong 0 of 28 | wrong: 
+qa_nonames: correct 24 / ambiguous 3 / wrong 1 of 28 | wrong: Garabashi Glacier

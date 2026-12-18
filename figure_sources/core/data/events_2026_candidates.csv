@@ -1,0 +1,15 @@
+event_id,date,lat,lon,loc_basis,named_glacier,type,include,notes
+A1_LangtangLirung,2026-08-26,28.28858,85.52701,source-area centroid (Rui Li arXiv 2609.04563v1),,rock-ice avalanche,1,ICIMOD: rock and glacier ice detached; HiRISK point 28.288708 85.528159 used as sensitivity
+A2_BudhiGandaki,2026-10-11,,,none,,ice-rock avalanche,0,rule 3: no coordinates; sources disagree (S slopes of Chamar vs between Chamar and Syerangi); glacier unnamed
+A3_Suldenferner,2026-07-27,46.50889,10.54500,named glacier; search centre Ortler summit (Wikipedia),Solda / Sulden,ice avalanche,1,Prov. Bolzano: important ice collapse on Vedretta di Solda; serac zone linking Passo di Solda flow to main body = main glacier (RGI 11-02917 named Solda / Sulden); Solda I-IV are separate small ice bodies
+A4_WeisshornEast,2026-08-24,46.10167,7.71611,peak coordinates (Weisshorn summit; Wikipedia),,ice avalanche,1,Randa/Keystone-SDA: break-offs of the Weisshorn East hanging glacier; no RGI glacier of that name (WEISSHORN GLACIER DU-S/DU-N-I are on the west face)
+A5_KhumbuIcefall,2026-05-05,27.98806,86.92500,named glacier; search centre Everest summit (Wikipedia),Khumbu Glacier,ice avalanche,1,Outside: ice serac collapsed in Khumbu Icefall; A6 (April serac break-off) is the same glacier and is merged here
+A6_KhumbuSerac,2026-04,,,merged,,ice avalanche,0,same glacier as A5; merged
+A7_Alpamayo,2026-06,,,protocol-external,,ice avalanche,0,found only by supplementary queries outside the fixed list; not evaluated
+A8_Humantay_July,2026-07-27,,,date contested,,snow-ice avalanche,0,rule 4: INAIGEM says footage probably from another date; same glacier as A9
+A9_Humantay,2026-08-20,-13.313348,-72.587076,peak coordinates (Humantay summit; Wikipedia),,ice avalanche,1,Diario Correo: enorme masa de hielo del nevado Humantay se desprende tras sismo (20 Aug M7.2)
+A10_KuberBhandar,2026-05-24,,,protocol-external,,snow-ice avalanche,0,found only by supplementary queries; location only as upper Kanchan Ganga catchment; not evaluated
+A11_MuztaghAta2,2026-09-05,38.27833,75.11583,peak coordinates (Muztagh Ata summit; Wikipedia),,snow-ice avalanche,1,People's Daily: large mass of ice and snow fell from the summit onto No. 2 Glacier; No. 2 Glacier has no RGI name
+A12_Planpincieux,2026-07-15..2026-08-06,45.86889,6.98889,named glacier; search centre Grandes Jorasses (Pointe Walker),Planpincieux,ice avalanche,1,La Stampa 6 Aug: crolli di porzioni di ghiaccio at the front; low confidence on volumes and exact dates
+A13_AiguilleduMidi,2026-08-12,,,rule 2,,rock fall,0,source: rock collapse of about 15000 m3 that removed old ice; no glacier-ice detachment described
+A14_Mizhirgi,2026-09-06,,,rule 3,,avalanche,0,face not specified; no official classification

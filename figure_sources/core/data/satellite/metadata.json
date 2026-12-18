@@ -1,0 +1,150 @@
+{
+  "A1_LangtangLirung": {
+    "scene_id": "S2B_45RUM_20251117_0_L2A",
+    "datetime": "2025-11-17T05:00:49.018000Z",
+    "date": "2025-11-17",
+    "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/R/UM/2025/11/S2B_45RUM_20251117_0_L2A/TCI.tif",
+    "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_45RUM_20251117_0_L2A",
+    "platform": "sentinel-2b",
+    "collection": "sentinel-2-l2a",
+    "product": "Level-2A true-colour image (TCI, red/green/blue)",
+    "attribution": "Contains modified Copernicus Sentinel data (2025)",
+    "cloud_cover_scene_percent": 0.052343,
+    "crs": "EPSG:32645",
+    "pixel_size_m": [
+      10.0,
+      10.0
+    ],
+    "bounds_relative_km": [
+      -6.310741197353462,
+      5.409258802646538,
+      -3.9306091562309304,
+      1.5293908437690698
+    ],
+    "bounds_projected_m": [
+      349240.0,
+      3126120.0,
+      360960.0,
+      3131580.0
+    ],
+    "shape_rgb": [
+      546,
+      1172,
+      3
+    ],
+    "sha256": "d13d7d506f25369d66778e9eb5d17fff2d50a696a75bb23769de6b4cf7bbd4e2",
+    "processing": "Rectangular crop of source TCI; no synthetic content, compositing, retouching or local contrast enhancement; original RGB values retained",
+    "black_nodata_fraction": 0.0
+  },
+  "A3_Suldenferner": {
+    "scene_id": "S2C_32TPS_20250919_0_L2A",
+    "datetime": "2025-09-19T10:18:12.178000Z",
+    "date": "2025-09-19",
+    "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/PS/2025/9/S2C_32TPS_20250919_0_L2A/TCI.tif",
+    "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_32TPS_20250919_0_L2A",
+    "platform": "sentinel-2c",
+    "collection": "sentinel-2-l2a",
+    "product": "Level-2A true-colour image (TCI, red/green/blue)",
+    "attribution": "Contains modified Copernicus Sentinel data (2025)",
+    "cloud_cover_scene_percent": 0.003318,
+    "crs": "EPSG:32632",
+    "pixel_size_m": [
+      10.0,
+      10.0
+    ],
+    "bounds_relative_km": [
+      -2.160707734439522,
+      5.699292265560478,
+      -3.3307256202436983,
+      0.32927437975630164
+    ],
+    "bounds_projected_m": [
+      616370.0,
+      5148420.0,
+      624230.0,
+      5152080.0
+    ],
+    "shape_rgb": [
+      366,
+      786,
+      3
+    ],
+    "sha256": "dbf9a59d1b2e5d0d0b408658bb0ef06b99bb2f436cf0095e5a5caaef9b5590b6",
+    "processing": "Rectangular crop of source TCI; no synthetic content, compositing, retouching or local contrast enhancement; original RGB values retained",
+    "black_nodata_fraction": 0.0
+  },
+  "A11_MuztaghAta2": {
+    "scene_id": "S2C_43SEC_20250901_0_L2A",
+    "datetime": "2025-09-01T05:58:40.636000Z",
+    "date": "2025-09-01",
+    "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/S/EC/2025/9/S2C_43SEC_20250901_0_L2A/TCI.tif",
+    "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_43SEC_20250901_0_L2A",
+    "platform": "sentinel-2c",
+    "collection": "sentinel-2-l2a",
+    "product": "Level-2A true-colour image (TCI, red/green/blue)",
+    "attribution": "Contains modified Copernicus Sentinel data (2025)",
+    "cloud_cover_scene_percent": 0.006493,
+    "crs": "EPSG:32643",
+    "pixel_size_m": [
+      10.0,
+      10.0
+    ],
+    "bounds_relative_km": [
+      -9.08101007996284,
+      1.0189899200371584,
+      -1.1533889228999614,
+      3.5466110771000383
+    ],
+    "bounds_projected_m": [
+      501050.0,
+      4235550.0,
+      511150.0,
+      4240250.0
+    ],
+    "shape_rgb": [
+      470,
+      1010,
+      3
+    ],
+    "sha256": "b6cffe4db242f2e15b006668660899dd7a6eea94fe3272ea0c42d863f7f5cba8",
+    "processing": "Rectangular crop of source TCI; no synthetic content, compositing, retouching or local contrast enhancement; original RGB values retained",
+    "black_nodata_fraction": 2.106593638087213e-06
+  },
+  "A9_Humantay": {
+    "scene_id": "S2C_18LYL_20250705_0_L2A",
+    "datetime": "2025-07-05T15:17:00.737000Z",
+    "date": "2025-07-05",
+    "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/L/YL/2025/7/S2C_18LYL_20250705_0_L2A/TCI.tif",
+    "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_18LYL_20250705_0_L2A",
+    "platform": "sentinel-2c",
+    "collection": "sentinel-2-l2a",
+    "product": "Level-2A true-colour image (TCI, red/green/blue)",
+    "attribution": "Contains modified Copernicus Sentinel data (2025)",
+    "cloud_cover_scene_percent": 0.260885,
+    "crs": "EPSG:32718",
+    "pixel_size_m": [
+      10.0,
+      10.0
+    ],
+    "bounds_relative_km": [
+      -3.8181458142693154,
+      4.091854185730685,
+      -1.8738462228253483,
+      1.8061537771746516
+    ],
+    "bounds_projected_m": [
+      757580.0,
+      8525070.0,
+      765490.0,
+      8528750.0
+    ],
+    "shape_rgb": [
+      368,
+      791,
+      3
+    ],
+    "sha256": "019a0175640797cf8c5e2bce065779303d263778e8bca04b1a170d907cd547e5",
+    "processing": "Rectangular crop of source TCI; no synthetic content, compositing, retouching or local contrast enhancement; original RGB values retained",
+    "black_nodata_fraction": 0.0
+  }
+}

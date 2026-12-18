@@ -1,0 +1,766 @@
+{
+ "inputs_sha256": {
+  "events_2026_mapped.csv": "f86fabdbbff9fa0a7422ef05f9597057d2acf244566e05120d79a214228eec5c",
+  "figure_glaciers.csv.gz": "aa4f732d8176f928d85fe73e25eaae862df3e37a5df22a3b559a52cc23e5a6f8",
+  "frozen_predictions.csv.gz": "cfc450011aee48c77c2fa7f7eb5d0de13986e74793b594f284fda9a61e5aca36",
+  "heldout_event_predictions.csv": "110f50fbb0e769d94f57ea9f2a12453c88baf036910689bd207c7a44c602e268",
+  "prospective_2026.json": "328dc0397b407d756f8f25eb42f3b5dee974a31f6a7086db759026f72f06606f"
+ },
+ "risk_set_sizes": {
+  "W1": 132235,
+  "W2": 132216,
+  "W3": 132209,
+  "TE": 132195
+ },
+ "events": {
+  "W1": 19,
+  "W2": 7,
+  "W3": 14,
+  "TE": 28
+ },
+ "annual_counts": {
+  "2000": 4,
+  "2001": 4,
+  "2002": 4,
+  "2003": 2,
+  "2004": 5,
+  "2007": 3,
+  "2008": 2,
+  "2009": 2,
+  "2010": 3,
+  "2012": 3,
+  "2013": 3,
+  "2014": 2,
+  "2015": 3,
+  "2016": 6,
+  "2017": 2,
+  "2018": 5,
+  "2019": 4,
+  "2020": 4,
+  "2021": 2,
+  "2022": 4,
+  "2025": 1
+ },
+ "outline_year_quantiles": {
+  "q05": 1994.0,
+  "q25": 2000.0,
+  "q50": 2002.0,
+  "q75": 2005.0,
+  "q95": 2010.0
+ },
+ "n_study_glaciers": 132364,
+ "n_regions": 39,
+ "event_regions": {
+  "training": 15,
+  "evaluation": 14
+ },
+ "median_attributes": {
+  "all_study_glaciers": {
+   "area_km2": 0.3601422065531375,
+   "relief_m": 442.55634999999984,
+   "slope_deg": 25.1294545
+  },
+  "training_events": {
+   "area_km2": 2.184629840458694,
+   "relief_m": 1047.8428,
+   "slope_deg": 24.172483
+  },
+  "evaluation_events": {
+   "area_km2": 3.835159256069433,
+   "relief_m": 1378.49975,
+   "slope_deg": 23.4672575
+  }
+ },
+ "rate_models": {
+  "training": {
+   "area": {
+    "columns": [
+     "logA"
+    ],
+    "n_rows_in_event_strata": 96633,
+    "n_event_strata": 24,
+    "n_events": 40,
+    "loglik": -290.0783616714194,
+    "coef": {
+     "logA": {
+      "estimate": 0.7896517377405988,
+      "se_wald": 0.09233269254422644,
+      "profile_95": [
+       0.6063593313642565,
+       0.9698609449939063
+      ],
+      "region_bootstrap_95": [
+       0.6243913567649112,
+       0.9514630058266241
+      ],
+      "region_bootstrap_valid": 2000
+     }
+    }
+   },
+   "relief": {
+    "columns": [
+     "logR"
+    ],
+    "n_rows_in_event_strata": 96633,
+    "n_event_strata": 24,
+    "n_events": 40,
+    "loglik": -281.0173011379288,
+    "coef": {
+     "logR": {
+      "estimate": 2.321944048528908,
+      "se_wald": 0.26605000817040975,
+      "profile_95": [
+       1.8062458786795328,
+       2.8519224058764796
+      ],
+      "region_bootstrap_95": [
+       1.8608661579930394,
+       2.9686511310198873
+      ],
+      "region_bootstrap_valid": 2000
+     }
+    }
+   },
+   "area+relief": {
+    "columns": [
+     "logA",
+     "logR"
+    ],
+    "n_rows_in_event_strata": 96633,
+    "n_event_strata": 24,
+    "n_events": 40,
+    "loglik": -280.6971128524009,
+    "coef": {
+     "logA": {
+      "estimate": 0.1418255405941014,
+      "se_wald": 0.17673227975369765,
+      "profile_95": [
+       -0.2072641900568088,
+       0.4865705919010124
+      ],
+      "region_bootstrap_95": [
+       -0.3491407707347165,
+       0.5023381163728105
+      ],
+      "region_bootstrap_valid": 2000
+     },
+     "logR": {
+      "estimate": 2.0109215169511945,
+      "se_wald": 0.47001718390790687,
+      "profile_95": [
+       1.09524082355898,
+       2.938731756631607
+      ],
+      "region_bootstrap_95": [
+       1.0467086714422098,
+       3.5706633214888255
+      ],
+      "region_bootstrap_valid": 2000
+     }
+    }
+   },
+   "area+relief+population": {
+    "columns": [
+     "logA",
+     "logR",
+     "log_pop50"
+    ],
+    "n_rows_in_event_strata": 96633,
+    "n_event_strata": 24,
+    "n_events": 40,
+    "loglik": -275.8676850388358,
+    "coef": {
+     "logA": {
+      "estimate": 0.2592687166402426,
+      "se_wald": 0.1857249305730442,
+      "profile_95": [
+       -0.10607326244520623,
+       0.6229210049209785
+      ]
+     },
+     "logR": {
+      "estimate": 1.713542314524284,
+      "se_wald": 0.47872575102868553,
+      "profile_95": [
+       0.7814661720290198,
+       2.658866575914942
+      ]
+     },
+     "log_pop50": {
+      "estimate": 0.3053945581054721,
+      "se_wald": 0.11027718408073184,
+      "profile_95": [
+       0.10547687839717908,
+       0.5387818633551189
+      ]
+     }
+    }
+   },
+   "geometry+population": {
+    "columns": [
+     "logA",
+     "logR",
+     "slope10",
+     "zmax_km",
+     "log_pop50"
+    ],
+    "n_rows_in_event_strata": 96633,
+    "n_event_strata": 24,
+    "n_events": 40,
+    "loglik": -275.57405694321585,
+    "coef": {
+     "logA": {
+      "estimate": 0.17423709685114672,
+      "se_wald": 0.3001559904321532,
+      "profile_95": [
+       -0.4196884308546335,
+       0.7571791208230807
+      ]
+     },
+     "logR": {
+      "estimate": 2.0364976670712824,
+      "se_wald": 0.6847447473015473,
+      "profile_95": [
+       0.707483031457917,
+       3.391830613563912
+      ]
+     },
+     "slope10": {
+      "estimate": -0.1565317418501122,
+      "se_wald": 0.4016906841296508,
+      "profile_95": [
+       -0.9570255469652199,
+       0.616266787791671
+      ]
+     },
+     "zmax_km": {
+      "estimate": -0.23160941193494083,
+      "se_wald": 0.3676213106579364,
+      "profile_95": [
+       -0.9869356990127501,
+       0.4770857712436155
+      ]
+     },
+     "log_pop50": {
+      "estimate": 0.30122322454867145,
+      "se_wald": 0.11050009267960179,
+      "profile_95": [
+       0.10072571901454123,
+       0.5350400006443659
+      ]
+     }
+    }
+   }
+  },
+  "evaluation": {
+   "area": {
+    "columns": [
+     "logA"
+    ],
+    "n_rows_in_event_strata": 64383,
+    "n_event_strata": 14,
+    "n_events": 28,
+    "loglik": -194.29118669520972,
+    "coef": {
+     "logA": {
+      "estimate": 0.8838970100296317,
+      "se_wald": 0.11014641452622002,
+      "profile_95": [
+       0.6672310039467767,
+       1.1009069956278457
+      ],
+      "region_bootstrap_95": [
+       0.7007848034663876,
+       1.0793430676446092
+      ],
+      "region_bootstrap_valid": 2000
+     }
+    }
+   },
+   "relief": {
+    "columns": [
+     "logR"
+    ],
+    "n_rows_in_event_strata": 64383,
+    "n_event_strata": 14,
+    "n_events": 28,
+    "loglik": -180.11522118975302,
+    "coef": {
+     "logR": {
+      "estimate": 2.797269303565356,
+      "se_wald": 0.3207599136031799,
+      "profile_95": [
+       2.182630990068158,
+       3.4448552341920893
+      ],
+      "region_bootstrap_95": [
+       2.275595311398316,
+       3.850497610641127
+      ],
+      "region_bootstrap_valid": 2000
+     }
+    }
+   },
+   "area+relief": {
+    "columns": [
+     "logA",
+     "logR"
+    ],
+    "n_rows_in_event_strata": 64383,
+    "n_event_strata": 14,
+    "n_events": 28,
+    "loglik": -180.05045860261362,
+    "coef": {
+     "logA": {
+      "estimate": -0.07633347298920005,
+      "se_wald": 0.21236425806455875,
+      "profile_95": [
+       -0.49674702764210255,
+       0.33788215265174426
+      ],
+      "region_bootstrap_95": [
+       -0.6621471974119246,
+       0.3169181666769114
+      ],
+      "region_bootstrap_valid": 2000
+     },
+     "logR": {
+      "estimate": 2.9652933351185573,
+      "se_wald": 0.5670985896697599,
+      "profile_95": [
+       1.8638804880429238,
+       4.089296373197636
+      ],
+      "region_bootstrap_95": [
+       1.7582618974651474,
+       5.186762230910953
+      ],
+      "region_bootstrap_valid": 2000
+     }
+    }
+   },
+   "area+relief+population": {
+    "columns": [
+     "logA",
+     "logR",
+     "log_pop50"
+    ],
+    "n_rows_in_event_strata": 64383,
+    "n_event_strata": 14,
+    "n_events": 28,
+    "loglik": -178.9719235573274,
+    "coef": {
+     "logA": {
+      "estimate": -0.13555266172616298,
+      "se_wald": 0.21380133974561213,
+      "profile_95": [
+       -0.5579966309214205,
+       0.28250824471852
+      ]
+     },
+     "logR": {
+      "estimate": 3.1647626036153156,
+      "se_wald": 0.5853356866092351,
+      "profile_95": [
+       2.0286100958117155,
+       4.325808025046112
+      ]
+     },
+     "log_pop50": {
+      "estimate": -0.16896801459975555,
+      "se_wald": 0.11436319423536405,
+      "profile_95": [
+       -0.4023656123845385,
+       0.05840777371443683
+      ]
+     }
+    }
+   },
+   "geometry+population": {
+    "columns": [
+     "logA",
+     "logR",
+     "slope10",
+     "zmax_km",
+     "log_pop50"
+    ],
+    "n_rows_in_event_strata": 64383,
+    "n_event_strata": 14,
+    "n_events": 28,
+    "loglik": -178.9358800591723,
+    "coef": {
+     "logA": {
+      "estimate": -0.20140375296782184,
+      "se_wald": 0.34074797266794976,
+      "profile_95": [
+       -0.8789436575042727,
+       0.45860204944787974
+      ]
+     },
+     "logR": {
+      "estimate": 3.299481181194708,
+      "se_wald": 0.8068950974768283,
+      "profile_95": [
+       1.74565846919262,
+       4.910147463642138
+      ]
+     },
+     "slope10": {
+      "estimate": -0.11730405821683484,
+      "se_wald": 0.46916663934487435,
+      "profile_95": [
+       -1.0536091708271103,
+       0.7840825806677473
+      ]
+     },
+     "zmax_km": {
+      "estimate": -0.022538971023240855,
+      "se_wald": 0.46554549073505447,
+      "profile_95": [
+       -0.9585905453706718,
+       0.8755286518774861
+      ]
+     },
+     "log_pop50": {
+      "estimate": -0.16916252080770475,
+      "se_wald": 0.11465271775913219,
+      "profile_95": [
+       -0.40342737020901637,
+       0.05864707166181295
+      ]
+     }
+    }
+   }
+  },
+  "note": "log-linear rate models with region x window strata (conditional likelihood); logA = ln area (km2), logR = ln relief (m), slope10 = mean slope / 10 degrees, zmax_km = maximum elevation (km), log_pop50 = ln(1 + population within 50 km)"
+ },
+ "display_anchors": {
+  "training_area": {
+   "b": 0.7896517377405988,
+   "c_per_year": 1.799857672602828e-05
+  },
+  "training_relief": {
+   "b": 2.321944048528908,
+   "c_per_year": 4.545900543265135e-12
+  },
+  "evaluation_area": {
+   "b": 0.8838970100296317,
+   "c_per_year": 1.7204295152803656e-05
+  },
+  "evaluation_relief": {
+   "b": 2.797269303565356,
+   "c_per_year": 1.6778940781740828e-13
+  }
+ },
+ "size_dependence": {
+  "relief": {
+   "pooled_within_region_rank_correlation_with_area": 0.7472963220783689,
+   "pearson_with_log_area_all": 0.7466456459006278
+  },
+  "slope_deg": {
+   "pooled_within_region_rank_correlation_with_area": -0.4417032475744539,
+   "pearson_with_log_area_all": -0.4429241292383348
+  },
+  "zmax_m": {
+   "pooled_within_region_rank_correlation_with_area": 0.32042227560154996,
+   "pearson_with_log_area_all": 0.05187070579671383
+  }
+ },
+ "event_percentiles": {
+  "Q_area_km2": {
+   "median": 95.24664742645922,
+   "q25": 78.56902322466344,
+   "q75": 97.72327380738453,
+   "n_ge_50": 26,
+   "n_ge_90": 18
+  },
+  "Q_relief": {
+   "median": 96.84196876165434,
+   "q25": 81.89609528288447,
+   "q75": 99.25342868363704,
+   "n_ge_50": 26,
+   "n_ge_90": 20
+  },
+  "Q_slope_deg": {
+   "median": 33.30562551540091,
+   "q25": 19.215109737555647,
+   "q75": 70.9931310818546,
+   "n_ge_50": 11,
+   "n_ge_90": 3
+  },
+  "Q_zmax_m": {
+   "median": 88.43518207167872,
+   "q25": 70.32582907917747,
+   "q75": 98.92273151582512,
+   "n_ge_50": 24,
+   "n_ge_90": 13
+  },
+  "Mquintile_relief": {
+   "median": 92.66322353507759,
+   "q25": 76.0353501699207,
+   "q75": 96.87105468278278,
+   "n_ge_50": 25,
+   "n_ge_90": 15
+  },
+  "Mdecile_relief": {
+   "median": 87.22988505747126,
+   "q25": 57.32910500352361,
+   "q75": 97.38754420866489,
+   "n_ge_50": 24,
+   "n_ge_90": 12
+  },
+  "Mresid_relief": {
+   "median": 92.93216803130927,
+   "q25": 61.79164281625644,
+   "q75": 99.20538108346909,
+   "n_ge_50": 24,
+   "n_ge_90": 17
+  },
+  "Mquintile_slope_deg": {
+   "median": 67.88633505658795,
+   "q25": 37.82234957020057,
+   "q75": 83.21895043757245,
+   "n_ge_50": 18,
+   "n_ge_90": 5
+  },
+  "Mdecile_slope_deg": {
+   "median": 72.26158298522947,
+   "q25": 45.663733854722125,
+   "q75": 89.72413793103449,
+   "n_ge_50": 19,
+   "n_ge_90": 6
+  },
+  "Mresid_slope_deg": {
+   "median": 74.24337979728404,
+   "q25": 52.95246047481547,
+   "q75": 85.7002381317796,
+   "n_ge_50": 22,
+   "n_ge_90": 6
+  },
+  "Mquintile_zmax_m": {
+   "median": 83.79932721537685,
+   "q25": 52.08006246169494,
+   "q75": 95.68530926169291,
+   "n_ge_50": 21,
+   "n_ge_90": 12
+  },
+  "Mdecile_zmax_m": {
+   "median": 77.16729147141518,
+   "q25": 48.52445870088212,
+   "q75": 95.62126380492418,
+   "n_ge_50": 20,
+   "n_ge_90": 10
+  },
+  "Mresid_zmax_m": {
+   "median": 76.57024605595893,
+   "q25": 42.29603087100331,
+   "q75": 94.20685374583624,
+   "n_ge_50": 20,
+   "n_ge_90": 10
+  }
+ },
+ "event_area_quintile_counts": {
+  "1": 1,
+  "2": 2,
+  "3": 4,
+  "4": 21
+ },
+ "top_decile_rate_ratio": {
+  "B0": {
+   "events_top": 5,
+   "glaciers_top": 13195,
+   "events_rest": 23,
+   "glaciers_rest": 119000,
+   "rate_ratio": 1.960558182447238,
+   "exact_conditional_95": [
+    0.5822196693483791,
+    5.2724230682331745
+   ],
+   "expected_top": 3.7036301172030575,
+   "expected_total": 23.318335580438493
+  },
+  "B1": {
+   "events_top": 14,
+   "glaciers_top": 13203,
+   "events_rest": 14,
+   "glaciers_rest": 118992,
+   "rate_ratio": 9.012497159736425,
+   "exact_conditional_95": [
+    3.9826287251855534,
+    20.394847388259315
+   ],
+   "expected_top": 11.560027482497425,
+   "expected_total": 23.280350829251333
+  },
+  "B2": {
+   "events_top": 18,
+   "glaciers_top": 13203,
+   "events_rest": 10,
+   "glaciers_rest": 118992,
+   "rate_ratio": 16.222494887525563,
+   "exact_conditional_95": [
+    7.099958724510097,
+    39.33608201503601
+   ],
+   "expected_top": 9.31143660218397,
+   "expected_total": 23.31444440719975
+  },
+  "FULL": {
+   "events_top": 18,
+   "glaciers_top": 13203,
+   "events_rest": 10,
+   "glaciers_rest": 118992,
+   "rate_ratio": 16.222494887525563,
+   "exact_conditional_95": [
+    7.099958724510097,
+    39.33608201503601
+   ],
+   "expected_top": 10.08079220424949,
+   "expected_total": 23.77674823952735
+  }
+ },
+ "expected_total_events": {
+  "B0": 23.318335580438493,
+  "B1": 23.280350829251333,
+  "B2": 23.31444440719975,
+  "FULL": 23.77674823952735
+ },
+ "B2_deciles": {
+  "top_observed": 18,
+  "top_expected": 9.31143660218397,
+  "top_obs_over_exp": 1.9331066482027222,
+  "top_obs_over_exp_95": [
+   1.1456815136235146,
+   3.0551419166464218
+  ],
+  "lower_six_observed": 2,
+  "lower_six_expected": 6.968801893940237
+ },
+ "heldout_event_level": {
+  "spearman_frozen_vs_heldout_B2": 0.9365079365079365,
+  "median_abs_shift_pct_points": 0.2815427013254137,
+  "max_abs_shift_pct_points": 48.04299889746417,
+  "n_heldout_lower": 16,
+  "n_heldout_higher": 9,
+  "n_ge90_frozen": 18,
+  "n_ge90_heldout": 18,
+  "n_cross_90": 0,
+  "B2_minus_B1_heldout_median": 0.7696057172121158,
+  "n_B2_above_B1_heldout": 17,
+  "n_ge90_B1_heldout": 14
+ },
+ "cases_2026": {
+  "A1_LangtangLirung": {
+   "rgi_id": "RGI2000-v7.0-G-15-05732",
+   "o2region": "15-01",
+   "area_km2": 9.841571728417923,
+   "relief_m": 3562.1656,
+   "slope_deg": 32.450264,
+   "zmax_m": 7199.8696,
+   "pct_area": 97.55490151686665,
+   "pct_relief": 99.7056825899932,
+   "pct_slope": 70.04754358161648,
+   "pct_zmax": 98.68689155535431,
+   "cenlon": 85.53679972649643,
+   "cenlat": 28.2779625
+  },
+  "A3_Suldenferner": {
+   "rgi_id": "RGI2000-v7.0-G-11-02917",
+   "o2region": "11-01",
+   "area_km2": 3.821888745074931,
+   "relief_m": 1289.5275000000001,
+   "slope_deg": 23.778465,
+   "zmax_m": 3663.4395,
+   "pct_area": 95.3970080552359,
+   "pct_relief": 96.26006904487917,
+   "pct_slope": 38.89528193325662,
+   "pct_zmax": 91.02416570771001,
+   "cenlon": 10.570528250254716,
+   "cenlat": 46.4949425
+  },
+  "A11_MuztaghAta2": {
+   "rgi_id": "RGI2000-v7.0-G-13-18588",
+   "o2region": "13-02",
+   "area_km2": 11.744953156419085,
+   "relief_m": 3229.0342,
+   "slope_deg": 25.339336,
+   "zmax_m": 7483.6616,
+   "pct_area": 98.9269643475251,
+   "pct_relief": 99.85000576900889,
+   "pct_slope": 42.99065420560748,
+   "pct_zmax": 99.96538594669435,
+   "cenlon": 75.10396477826981,
+   "cenlat": 38.2891735
+  },
+  "A9_Humantay_01698": {
+   "rgi_id": "RGI2000-v7.0-G-16-01698",
+   "o2region": "16-01",
+   "area_km2": 0.445398117822009,
+   "relief_m": 682.2826000000005,
+   "slope_deg": 35.257946,
+   "zmax_m": 5341.389,
+   "pct_area": 55.544840887174544,
+   "pct_relief": 75.89199614271938,
+   "pct_slope": 87.60848601735776,
+   "pct_zmax": 42.57473481195757,
+   "cenlon": -72.58937365830258,
+   "cenlat": -13.317173
+  },
+  "A9_Humantay_01699": {
+   "rgi_id": "RGI2000-v7.0-G-16-01699",
+   "o2region": "16-01",
+   "area_km2": 0.504431180650659,
+   "relief_m": 660.4975000000004,
+   "slope_deg": 33.654644,
+   "zmax_m": 5242.06,
+   "pct_area": 59.98071359691418,
+   "pct_relief": 74.05978784956605,
+   "pct_slope": 82.2082931533269,
+   "pct_zmax": 26.856316297010608,
+   "cenlon": -72.5922027905904,
+   "cenlat": -13.310947
+  },
+  "A9_Humantay_01700": {
+   "rgi_id": "RGI2000-v7.0-G-16-01700",
+   "o2region": "16-01",
+   "area_km2": 0.605681855141611,
+   "relief_m": 886.0946000000004,
+   "slope_deg": 32.113663,
+   "zmax_m": 5343.264,
+   "pct_area": 64.51301832208293,
+   "pct_relief": 86.35486981677917,
+   "pct_slope": 75.69913211186113,
+   "pct_zmax": 42.96046287367406,
+   "cenlon": -72.58587762332235,
+   "cenlat": -13.306849
+  },
+  "A9_Humantay_01691": {
+   "rgi_id": "RGI2000-v7.0-G-16-01691",
+   "o2region": "16-01",
+   "area_km2": 0.249385852391653,
+   "relief_m": 603.8762999999999,
+   "slope_deg": 37.77883,
+   "zmax_m": 5324.4883,
+   "pct_area": 35.00482160077146,
+   "pct_relief": 67.98457087753134,
+   "pct_slope": 93.24975891996142,
+   "pct_zmax": 39.681774349083895,
+   "cenlon": -72.57958610654981,
+   "cenlat": -13.3133115
+  },
+  "A9_Humantay_01695": {
+   "rgi_id": "RGI2000-v7.0-G-16-01695",
+   "o2region": "16-01",
+   "area_km2": 0.201532470878441,
+   "relief_m": 648.9723999999997,
+   "slope_deg": 45.05205,
+   "zmax_m": 5368.802,
+   "pct_area": 26.90453230472517,
+   "pct_relief": 72.95081967213115,
+   "pct_slope": 99.08389585342334,
+   "pct_zmax": 47.58919961427194,
+   "cenlon": -72.57837927124322,
+   "cenlat": -13.323334
+  }
+ }
+}

@@ -1,0 +1,9 @@
+Predictor,Source and period,W1 2000-04,W2 2005-09,W3 2010-15,Test 2016-25 and 2026
+log(1 + population within 50 km),"GHS-POP R2023A, 2015",static,static,static,static
+log area; relief; mean slope; maximum elevation,"RGI 7.0 (outline dates: median 2002, interquartile 2000-2005)",static,static,static,static
+mean bed slope; lower-third bed slope (about 100 m); maximum thickness,IceBoost v2 (inputs from 2010-2018),static,static,static,static
+terminus temperature,"CHELSA V2.1 bio1, 1981-2010, lapse-rate adjusted",static,static,static,static
+summer warming trend,CRU TS 4.10,1980-1999,1985-2004,1990-2009,1996-2015
+elevation-change level,"Hugonnet et al. 2021, five-year rates",design-missing,2000-2004,2005-2009,2010-2014
+elevation-change change,difference of the two latest rates,design-missing,design-missing,(2005-09) - (2000-04),(2010-14) - (2005-09)
+historical activity (B3 only),"other glaciers with earlier events, 25-km kernel",before 2000,before 2005,before 2010,before 2016

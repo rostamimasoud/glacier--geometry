@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-11-03T03:14:49.793726+00:00",
+  "matplotlib": "3.11.2",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:28:27) [Clang 14.0.6 ]",
+  "script_sha256": "9e61aa234a1a791e4cf4fb1f14d8b708b8daf901d44f0d19b6820b60356641fc",
+  "capture_summary_sha256": "e3702c41f7266b8a7bc4989fd751a86297f893abb2b4808ef01fa06d339bd796",
+  "paired_differences_sha256": "cf368637abaf16ac5901c64594bc3fdc0c211fd1ddabfb17d95fef238f96133a",
+  "size_inches": [
+    7.28,
+    4.65
+  ],
+  "png_dpi": 1200
+}

@@ -1,0 +1,42 @@
+PUBLIC SOURCE PRODUCTS AND SEPARATE DERIVED INPUTS
+
+Glacier-failure catalogue: Bashkova and Rupper, version v1.0-subm.
+https://doi.org/10.5281/zenodo.19477908
+The exact workbook used has SHA-256:
+0a5db9d233194edf53caf159dd2cb34cb0be4e1ac926e034f590fee92ef55c61
+
+RGI 7.0 glacier attributes:
+https://doi.org/10.5067/F6JMOVY5NAVZ
+
+Hugonnet et al. (2021), global glacier elevation-change rates:
+https://doi.org/10.1038/s41586-021-03436-z
+This is the describing paper DOI, not a claim of a version-specific data DOI.
+The analyzed input is hugonnet2021_rgi7_pergla_rates.csv, with its hash in data_manifest.json.
+
+IceBoost v2 grids:
+https://cluster.klima.uni-bremen.de/~oggm/ice_thickness/iceboost_v2/RGI70G/
+The original per-glacier URL construction is retained in the extraction scripts.
+
+CHELSA V2.1:
+https://doi.org/10.16904/envidat.228
+Exact source URLs used by the original reader:
+https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio1_1981-2010_V.2.1.tif
+https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/input/dem_latlong.nc
+
+CRU TS4.10 monthly temperature:
+Describing article: https://doi.org/10.1038/s41597-020-0453-3
+Five analyzed input files are listed in data_manifest.json. This publication
+DOI describes CRU TS version 4 generally, rather than the precise 4.10 release.
+
+GHS-POP R2023A:
+https://doi.org/10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE
+The analyzed population epoch is 2015.
+
+Publication references and product citations identify upstream sources; they do
+not imply that the study-specific corrected labels, extracted covariates, or
+complete model inputs have been publicly deposited. Full model-reproduction
+inputs remain separate and are inventoried in data_manifest.json. The smaller
+frozen tables needed to draw the figures are included under figure_sources/.
+
+Satellite image and Natural Earth sources for the figures are documented in
+the accompanying plotting-source package, including scene IDs and attribution.

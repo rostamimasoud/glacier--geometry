@@ -1,0 +1,17 @@
+{
+  "source": "<home>/glacier/WP7/catalog_v2/labels_v2.csv",
+  "source_sha256": "791a0dbbbcb9e77c2e688deec201d34126221f9a651a336f91c8471806c043fa",
+  "included_columns": [
+    "rgi_id",
+    "o2region",
+    "y_TE",
+    "year_TE",
+    "type_TE",
+    "name_TE"
+  ],
+  "risk_set": "y_TE not missing; 2016\u20132025 risk set",
+  "rows": 132195,
+  "events": 28,
+  "bundled_file": "evaluation_labels.csv.gz",
+  "bundled_sha256": "e4016ec1528e2666879e2b7e5228a41e94bbd1ad31af6097e98d407030bae56f"
+}

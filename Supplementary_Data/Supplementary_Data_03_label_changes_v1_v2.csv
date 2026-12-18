@@ -1,0 +1,25 @@
+RGI 7.0,Catalogue events,Training label (v1 -> v2),Test label (v1 -> v2),First year (v2)
+11-01268,Rinderhorn,background -> -,background -> -,undated
+11-02670,Titlis,background -> -,background -> -,undated
+12-00617,Mt. Donguz-Orunbashi,background -> -,background -> -,undated
+12-00911,Bezengi Wall,background -> -,background -> -,undated
+12-00964,Terskol Glacier-2017; Terskol Glacier-2010,background -> event,background -> -,2010
+13-19343,Shuraki Kapali-2017 (Sk-17); Shuraki Kapali-1971/1973 (Sk-73),background -> -,event -> -,1971
+13-52928,Kunlun Shan-K2,background -> event,background -> -,2000
+13-52971,Kunlun Shan-B4,background -> event,background -> -,2001
+13-52984,Kunlun Shan-B3,background -> event,background -> -,2001
+13-52988,Kunlun Shan-B2,background -> event,background -> -,2001
+13-69046,Oubuguoco Upper,background -> event,background -> -,2003
+13-71687,Sedongpu Gully-2021; Sedongpu Gully-2018; Sedongpu Gully-2017; Sedongpu Gully-2014; Sedongpu Gully-1968/1974,event -> -,- -> -,1968
+13-75558,Amney Machen-2019; Amney Machen-2016; Amney Machen-2007; Amney Machen-2004,background -> event,background -> -,2004
+14-15038,Gayari Military Base,background -> event,background -> -,2012
+15-05619,Zhalonggabu,background -> -,background -> -,1995
+15-09230,Jichudrake North 2,background -> -,background -> -,1966
+15-09245,Jhomohari South,background -> -,background -> -,1966
+15-09258,A lake in Jangothang,background -> -,background -> -,1966
+15-09259,Upper Chokham Tsho,background -> -,background -> -,1966
+15-09453,GLOF-1966,background -> -,background -> -,1966
+15-09686,Upper Jiejiu Tsho,background -> -,background -> -,1966
+15-09714,Cuoalong,background -> -,background -> -,1966
+15-10245,Upper Shegong Tsho,background -> -,background -> -,1966
+16-01935,Lake B_013,background -> event,background -> -,2008

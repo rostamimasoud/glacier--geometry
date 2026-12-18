@@ -1,0 +1,20 @@
+Term,B2 (C = 0.0316),FULL (C = 0.0316)
+log(1 + population within 50 km),0.327,0.279
+log area,0.350,0.403
+relief,0.297,0.286
+mean surface slope,0.040,-0.041
+maximum elevation,0.086,0.192
+mean bed slope (about 100 m),-,-0.023
+mean bed slope missing (indicator),-,-0.008
+lower-third bed slope,-,0.161
+lower-third bed slope missing (indicator),-,-0.015
+maximum ice thickness,-,-0.134
+maximum ice thickness missing (indicator),-,-0.000
+terminus temperature,-,0.327
+summer warming trend (20 yr),-,0.010
+elevation-change level,-,-0.157
+elevation-change level missing (indicator),-,-0.026
+elevation-change change,-,0.025
+elevation-change change missing (indicator),-,-0.038
+window effect W2 (unpenalized),-0.999,-1.024
+window effect W3 (unpenalized),-0.304,-0.347

@@ -1,0 +1,14 @@
+Descriptor,Comparison set,Median,Interquartile range,>=50th,>=90th
+Area,within region,95.2,78.6-97.7,26,18
+Relief,within region,96.8,81.9-99.3,26,20
+,region and area quintile,92.7,76.0-96.9,25,15
+,region and area decile,87.2,57.3-97.4,24,12
+,residual from log area (quadratic),92.9,61.8-99.2,24,17
+Mean slope,within region,33.3,19.2-71.0,11,3
+,region and area quintile,67.9,37.8-83.2,18,5
+,region and area decile,72.3,45.7-89.7,19,6
+,residual from log area (quadratic),74.2,53.0-85.7,22,6
+Maximum elevation,within region,88.4,70.3-98.9,24,13
+,region and area quintile,83.8,52.1-95.7,21,12
+,region and area decile,77.2,48.5-95.6,20,10
+,residual from log area (quadratic),76.6,42.3-94.2,20,10

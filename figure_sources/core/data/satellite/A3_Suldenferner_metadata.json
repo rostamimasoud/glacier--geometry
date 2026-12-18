@@ -1,0 +1,37 @@
+{
+  "scene_id": "S2C_32TPS_20250919_0_L2A",
+  "datetime": "2025-09-19T10:18:12.178000Z",
+  "date": "2025-09-19",
+  "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/PS/2025/9/S2C_32TPS_20250919_0_L2A/TCI.tif",
+  "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_32TPS_20250919_0_L2A",
+  "platform": "sentinel-2c",
+  "collection": "sentinel-2-l2a",
+  "product": "Level-2A true-colour image (TCI, red/green/blue)",
+  "attribution": "Contains modified Copernicus Sentinel data (2025)",
+  "cloud_cover_scene_percent": 0.003318,
+  "crs": "EPSG:32632",
+  "pixel_size_m": [
+    10.0,
+    10.0
+  ],
+  "bounds_relative_km": [
+    -2.160707734439522,
+    5.699292265560478,
+    -3.3307256202436983,
+    0.32927437975630164
+  ],
+  "bounds_projected_m": [
+    616370.0,
+    5148420.0,
+    624230.0,
+    5152080.0
+  ],
+  "shape_rgb": [
+    366,
+    786,
+    3
+  ],
+  "sha256": "dbf9a59d1b2e5d0d0b408658bb0ef06b99bb2f436cf0095e5a5caaef9b5590b6",
+  "processing": "Rectangular crop of source TCI; no synthetic content, compositing, retouching or local contrast enhancement; original RGB values retained",
+  "black_nodata_fraction": 0.0
+}
